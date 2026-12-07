@@ -1,3 +1,5 @@
 public/engine/
 node_modules/
 dist/
+engine-report.json
+dist-artifact/

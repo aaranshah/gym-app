@@ -2,13 +2,11 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import 'chessground/assets/chessground.base.css';
 import 'chessground/assets/chessground.cburnett.css';
-import '@fontsource-variable/schibsted-grotesk/wght.css';
-import '@fontsource/public-sans/400.css';
-import '@fontsource/public-sans/500.css';
-import '@fontsource/public-sans/600.css';
-import '@fontsource/public-sans/700.css';
 import './styles.css';
 import { App } from './App';
+
+// Self-hosted fonts, except in the artifact build, which links Google Fonts instead.
+if (import.meta.env.MODE !== 'artifact') void import('./fonts');
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
