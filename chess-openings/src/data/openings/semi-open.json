@@ -1,0 +1,176 @@
+[
+  {
+    "id": "scandinavian",
+    "side": "b",
+    "name": "Scandinavian Defence",
+    "family": "Scandinavian Defence",
+    "eco": "B01",
+    "moves": "e4 d5 {Challenges e4 at once.} exd5",
+    "popularity": 5,
+    "summary": "The Scandinavian (Centre Counter) attacks e4 on move one. Black usually recaptures with the queen and accepts losing a tempo for a clear, solid structure.",
+    "ideas": [
+      "After ...Qxd5 Nc3 the queen retreats to a5, d6 or d8.",
+      "Black develops with ...Nf6, ...c6, ...Bf5 or ...Bg4 and ...e6: a Caro-Kann-like set-up.",
+      "White gets a lead in development and more space, but no targets."
+    ]
+  },
+  {
+    "id": "scandinavian-qxd5",
+    "side": "b",
+    "name": "Main Line, 2...Qxd5",
+    "family": "Scandinavian Defence",
+    "eco": "B01",
+    "moves": "e4 d5 exd5 Qxd5 {Recaptures at once.} Nc3 {Develops with tempo on the queen.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Qa5 {The classical retreat: the queen pins c3 and stays active.} d4 Nf6 Nf3 c6 {Gives the queen a retreat on c7 and controls b5 and d5.} Bc4 Bf5 Bd2 e6 Nd5 Qd8 Nxf6+ gxf6", "weight": 2 },
+      { "moves": "Qd6 {The modern retreat, aiming for ...a6, ...Nf6, ...g6 or ...c6.} d4 Nf6 Nf3 a6 g3 Bg4 Bg2 Nc6 h3", "weight": 2 },
+      { "moves": "Qd8 {The most solid retreat.} d4 Nf6 Nf3 Bg4 h3 Bxf3 Qxf3 c6 Be3 e6", "weight": 1 }
+    ],
+    "summary": "The main Scandinavian lines. Black's queen comes out early but finds safe squares on a5, d6 or d8.",
+    "ideas": [
+      "Black's structure (c6 and e6) is very hard to crack.",
+      "White uses the extra tempi for central space and quick castling.",
+      "Watch for Nd5 and Bd2 tricks against the queen on a5."
+    ]
+  },
+  {
+    "id": "scandinavian-modern",
+    "name": "Modern Variation, 2...Nf6",
+    "family": "Scandinavian Defence",
+    "eco": "B01",
+    "moves": "e4 d5 exd5 Nf6 {Delays the recapture to avoid losing time with the queen.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "d4 Nxd5 c4 Nb6 Nf3 g6 Nc3 Bg7 Be3 O-O", "weight": 2 },
+      { "moves": "d4 Nxd5 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6", "weight": 1 }
+    ],
+    "summary": "With 2...Nf6 Black recaptures on d5 with a piece instead of the queen. White can gain space with c4 and d4.",
+    "ideas": [
+      "Black accepts that White gets a big centre and aims to attack it with pieces.",
+      "The fianchetto with ...g6 and ...Bg7 targets d4.",
+      "Gambit lines like 3.c4 c6 exist but are rarer."
+    ]
+  },
+  {
+    "id": "pirc",
+    "name": "Pirc Defence",
+    "family": "Pirc Defence",
+    "eco": "B07",
+    "moves": "e4 d6 d4 Nf6 {Attacks e4.} Nc3 g6 {Prepares ...Bg7 to strike at White's centre from a distance.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Be3 {The 150 Attack: Be3, Qd2, Bh6 to trade Black's best bishop.} Bg7 Qd2 c6 f3 b5 Nge2 Nbd7 Bh6 Bxh6 Qxh6 Bb7", "weight": 2 },
+      { "moves": "Nf3 {The Classical system.} Bg7 Be2 O-O O-O Bg4 Be3 Nc6 Qd2 e5 d5 Ne7", "weight": 2 }
+    ],
+    "summary": "The Pirc is a hypermodern defence. Black lets White build a big centre, fianchettoes the bishop, and later strikes back with ...e5 or ...c5.",
+    "ideas": [
+      "Black's bishop on g7 pressures d4; the counter-blows are ...e5, ...c5 and ...b5.",
+      "White can choose aggressive set-ups: the Austrian Attack (f4) or the 150 Attack (Be3, Qd2, Bh6).",
+      "If White over-extends, Black's counterattack can be very strong."
+    ]
+  },
+  {
+    "id": "pirc-austrian",
+    "name": "Austrian Attack",
+    "family": "Pirc Defence",
+    "eco": "B09",
+    "moves": "e4 d6 d4 Nf6 Nc3 g6 f4 {Builds a huge three-pawn centre, threatening e5.} Bg7 Nf3",
+    "popularity": 3,
+    "lines": [
+      { "moves": "O-O Bd3 Na6 {Supports ...c5 from a6.} O-O c5 d5 Rb8", "weight": 2 },
+      { "moves": "c5 {Hits the centre at once.} dxc5 Qa5 Bd3 Qxc5 Qe2 O-O Be3 Qa5 O-O Bg4", "weight": 2 }
+    ],
+    "summary": "The Austrian Attack is White's most ambitious answer to the Pirc: pawns on d4, e4 and f4 aim to crush Black with e5.",
+    "ideas": [
+      "White wants e5 to kick the f6-knight and open lines.",
+      "Black must counter fast with ...c5 or ...e5 before White's centre rolls forward.",
+      "Sharp tactics are common; know your lines."
+    ]
+  },
+  {
+    "id": "modern",
+    "name": "Modern Defence",
+    "family": "Modern Defence",
+    "eco": "B06",
+    "moves": "e4 g6 {Fianchettoes immediately, delaying ...Nf6 to stay flexible.} d4 Bg7",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Nc3 d6 Be3 a6 {Prepares ...b5 to gain queenside space.} Qd2 b5 f3 Nd7 h4 h5 Nh3", "weight": 2 },
+      { "moves": "Nf3 d6 c3 Nf6 Bd3 O-O O-O Nc6", "weight": 1 },
+      { "moves": "c4 d6 Nc3 Nc6 Be3 e5 d5 Nce7", "weight": 1 }
+    ],
+    "summary": "The Modern Defence is even more flexible than the Pirc. Black fianchettoes and decides later whether to play ...Nf6, ...c6, ...a6 or ...e5.",
+    "ideas": [
+      "Black delays ...Nf6 so that the knight can sometimes go to d7 or e7.",
+      "Queenside expansion with ...a6 and ...b5 is a key plan.",
+      "White should take space but avoid over-extending."
+    ]
+  },
+  {
+    "id": "alekhine",
+    "name": "Alekhine Defence",
+    "family": "Alekhine Defence",
+    "eco": "B02",
+    "moves": "e4 Nf6 {Provokes White's pawns forward so they become targets.} e5 Nd5 d4 d6 {Undermines e5 at once.}",
+    "popularity": 3,
+    "summary": "The Alekhine is a provocative hypermodern defence. Black invites White to chase the knight with pawns, then attacks the over-extended centre.",
+    "ideas": [
+      "Black's knight hops around while White's pawns advance; Black then hits the centre with ...d6, ...c5 and ...Nc6.",
+      "White chooses between the calm Modern (Nf3), the aggressive Four Pawns Attack and the Exchange Variation.",
+      "If White's centre collapses, Black gets excellent piece play."
+    ]
+  },
+  {
+    "id": "alekhine-modern",
+    "name": "Modern Variation",
+    "family": "Alekhine Defence",
+    "eco": "B04",
+    "moves": "e4 Nf6 e5 Nd5 d4 d6 Nf3 {Develops calmly and keeps the pawn on e5 well protected.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Bg4 {Pins the knight that defends e5.} Be2 e6 O-O Be7 c4 Nb6 h3 Bh5 Nc3 O-O Be3 d5 c5 Bxf3 gxf3 Nc8", "weight": 2 },
+      { "moves": "dxe5 Nxe5 g6 Bc4 c6 O-O Bg7 Re1 O-O", "weight": 1 },
+      { "moves": "g6 Bc4 Nb6 Bb3 Bg7 Qe2 Nc6 O-O O-O h3", "weight": 1 }
+    ],
+    "summary": "The Modern Variation is White's most popular choice. White avoids over-extending, keeps a small space advantage and develops normally.",
+    "ideas": [
+      "Black pins with ...Bg4 or fianchettoes with ...g6.",
+      "White's extra space on the kingside is a long-term edge.",
+      "Black's counterplay comes from pressure on d4 and e5."
+    ]
+  },
+  {
+    "id": "alekhine-four-pawns",
+    "name": "Four Pawns Attack",
+    "family": "Alekhine Defence",
+    "eco": "B03",
+    "moves": "e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 f4 {Four pawns abreast: the most ambitious line.}",
+    "popularity": 2,
+    "lines": [
+      "dxe5 fxe5 Nc6 Be3 Bf5 Nc3 e6 Nf3 Be7 d5 exd5 cxd5 Nb4"
+    ],
+    "summary": "The Four Pawns Attack grabs as much space as possible. If White consolidates, Black is crushed; if not, the centre becomes a target.",
+    "ideas": [
+      "White wants to keep the centre and push d5 at the right moment.",
+      "Black attacks the centre with ...Nc6, ...Bf5, ...e6 and ...c5.",
+      "Very sharp: tactics on the e-file and the b4-square matter."
+    ]
+  },
+  {
+    "id": "alekhine-exchange",
+    "name": "Exchange Variation",
+    "family": "Alekhine Defence",
+    "eco": "B03",
+    "moves": "e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 exd6 {Releases the tension, keeping a space advantage with c4 and d4.}",
+    "popularity": 2,
+    "lines": [
+      "cxd6 Nc3 g6 Be3 Bg7 Rc1 O-O b3"
+    ],
+    "summary": "The Exchange Variation gives White a slight space advantage without over-extending. Black gets a solid structure and pressure on d4.",
+    "ideas": [
+      "After ...cxd6 Black has a central pawn majority; after ...exd6 a symmetrical structure.",
+      "White's c4 and d4 pawns give space; Black targets d4 with ...g6, ...Bg7 and ...Nc6."
+    ]
+  }
+]

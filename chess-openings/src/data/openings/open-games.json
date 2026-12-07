@@ -1,0 +1,626 @@
+[
+  {
+    "id": "ruy-lopez",
+    "name": "Ruy Lopez",
+    "family": "Ruy Lopez",
+    "eco": "C60",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 {Attacks the knight that defends e5. The threat is not immediate, but the pressure lasts all game.}",
+    "popularity": 10,
+    "summary": "The Ruy Lopez (Spanish Game) is one of the oldest and deepest openings. White puts long-term pressure on Black's e5-pawn by targeting its defender, the c6-knight.",
+    "ideas": [
+      "White aims for c3 and d4 to build an ideal centre, keeping the bishop on the a4–e8 or b3–g8 diagonal.",
+      "Black often 'asks the question' with ...a6 and gains queenside space with ...b5.",
+      "Typical middlegames are slow manoeuvring battles: White's knight travels Nbd2–f1–g3, Black regroups with ...Re8, ...Bf8."
+    ]
+  },
+  {
+    "id": "ruy-morphy",
+    "side": "b",
+    "name": "Morphy Defence",
+    "family": "Ruy Lopez",
+    "eco": "C70",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 {Asks the bishop to decide. Taking on c6 does not win a pawn yet, because Black can regain e4.} Ba4 {Keeps the pin-like pressure on c6.} Nf6 {Counterattacks e4.} O-O {White ignores the threat to e4: if ...Nxe4, Re1 wins it back.}",
+    "popularity": 9,
+    "summary": "3...a6 is Black's most popular answer to the Ruy Lopez. After 4.Ba4 Nf6 5.O-O Black chooses between the solid Closed Defence (5...Be7) and the active Open Defence (5...Nxe4).",
+    "ideas": [
+      "The inclusion of ...a6 gives Black the option of ...b5 to kick the bishop at any time.",
+      "White castles before defending e4, because the e-file pin regains the pawn."
+    ]
+  },
+  {
+    "id": "ruy-closed",
+    "name": "Closed Defence",
+    "family": "Ruy Lopez",
+    "eco": "C84",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 {Calmly prepares to castle. Now Black really is threatening ...Nxe4.}",
+    "popularity": 9,
+    "lines": [
+      { "moves": "Re1 {Defends e4 and now Bxc6 followed by Nxe5 is a real threat.} b5 {Removes the threat to e5 by kicking the bishop.} Bb3 O-O c3 {Prepares d4 and gives the bishop a retreat on c2.} d6 h3 {Stops ...Bg4, which would pin the f3-knight and weaken White's grip on d4.}", "weight": 3 },
+      { "moves": "Re1 b5 Bb3 O-O c3 d6 d4 Bg4 {Without h3, Black pins the knight and pressures d4.} Be3 exd4 cxd4 Na5 Bc2 c5", "weight": 1 },
+      { "moves": "Re1 b5 Bb3 O-O h3 {An Anti-Marshall move: it avoids 8.c3 d5.} Bb7 d3 d6 a3 Qd7 Nbd2", "weight": 1 },
+      { "moves": "Re1 b5 Bb3 O-O a4 {The most popular Anti-Marshall: it pressures b5 straight away.} Bb7 d3 d6 Nc3 Na5 Ba2 b4 Ne2 c5", "weight": 1 },
+      { "moves": "d3 {A modern quiet line: White keeps everything protected and manoeuvres.} b5 Bb3 d6 a4 Bd7 c3 O-O Re1", "weight": 1 }
+    ],
+    "summary": "The Closed Ruy Lopez is one of the most important systems in chess. Both sides keep the centre closed and manoeuvre for a long time before the real fight starts.",
+    "ideas": [
+      "White's plan: c3, d4, h3 and the knight manoeuvre Nbd2–f1–g3 to attack on the kingside.",
+      "Black's plan: queenside expansion with ...c5 and ...Na5, or play against White's centre with ...exd4.",
+      "Many sub-systems arise after 9.h3, each defined by how Black regroups (Breyer, Chigorin, Zaitsev)."
+    ]
+  },
+  {
+    "id": "ruy-breyer",
+    "name": "Breyer Variation",
+    "family": "Ruy Lopez",
+    "eco": "C95",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d6 h3 Nb8 {The knight retreats to reroute via d7, freeing the c-pawn and supporting e5.}",
+    "popularity": 5,
+    "lines": [
+      "d4 Nbd7 Nbd2 Bb7 {The bishop eyes e4 along the long diagonal.} Bc2 Re8 Nf1 Bf8 {Typical Ruy regrouping: the bishop guards g7 and the rook supports e5.} Ng3 g6 {Prepares ...Bg7, re-fianchettoing the bishop.} a4 c5",
+      "d4 Nbd7 c4 c6 cxb5 axb5 Nc3 Bb7"
+    ],
+    "summary": "The Breyer is a flexible and very solid system. The knight steps back from c6 to d7 so Black can support e5 and expand on the queenside with ...c5.",
+    "ideas": [
+      "Black plays ...Nbd7, ...Bb7, ...Re8, ...Bf8 and often ...g6 and ...Bg7.",
+      "White aims for kingside play with Nf1–g3 and sometimes a4 to open the a-file.",
+      "Breaks to watch: ...c5 and ...d5 for Black, a4 and d5 for White."
+    ]
+  },
+  {
+    "id": "ruy-chigorin",
+    "name": "Chigorin Variation",
+    "family": "Ruy Lopez",
+    "eco": "C96",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d6 h3 Na5 {Hits the b3-bishop and frees the c-pawn.} Bc2 c5 {Gains queenside space and pressures d4.}",
+    "popularity": 4,
+    "lines": [
+      "d4 Qc7 {Supports e5 and prepares ...Bd7 or ...Nc6.} Nbd2 cxd4 cxd4 Nc6 Nb3 a5 {Threatens ...a4, kicking the knight.} Be3 a4 Nbd2 Bd7",
+      "d4 Nd7 {The Keres plan: the knight supports e5 and can go to b6.} Nbd2 exd4 cxd4 Nc6 d5 Nce5"
+    ],
+    "summary": "The Chigorin is the classical main line of the Closed Ruy Lopez. Black plays ...Na5 and ...c5 to gain queenside space and pressure White's centre.",
+    "ideas": [
+      "The knight on a5 can be offside; Black often brings it back via c6 or c4.",
+      "White aims for d5 to close the centre and then attacks on the kingside.",
+      "If the centre opens with ...cxd4, the c-file becomes important for both sides."
+    ]
+  },
+  {
+    "id": "ruy-zaitsev",
+    "name": "Zaitsev Variation",
+    "family": "Ruy Lopez",
+    "eco": "C92",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d6 h3 Bb7 {Puts pressure on e4 immediately, intending ...Re8 and ...Bf8.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "d4 Re8 Nbd2 Bf8 a4 h6 {Stops Ng5 ideas.} Bc2 exd4 cxd4 Nb4 {The knight heads for the excellent b4-square, hitting the c2-bishop.} Bb1 c5 d5 Nd7 Ra3 {The famous rook lift, aiming at the kingside along the third rank.}", "weight": 3 },
+      { "moves": "d4 Re8 Ng5 {Threatens f7.} Rf8 Nf3 Re8 {A well-known repetition.}", "weight": 1 }
+    ],
+    "summary": "The Zaitsev, a favourite of Karpov, puts maximum pressure on e4. It leads to sharp positions where White pushes d5 and Black hits back with ...c5 and ...f5.",
+    "ideas": [
+      "Black's pieces target e4: Bb7, Re8, Nf6 and the bishop on f8.",
+      "White must avoid Ng5 repetitions if they want to play for a win.",
+      "The rook lift Ra3 and the knight route Nf1–g3 support a kingside attack."
+    ]
+  },
+  {
+    "id": "ruy-marshall",
+    "name": "Marshall Attack",
+    "family": "Ruy Lopez",
+    "eco": "C89",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5 {Frank Marshall's gambit: Black gives up a pawn for a fast attack on White's king.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "exd5 Nxd5 Nxe5 Nxe5 Rxe5 c6 {Keeps the d5-knight secure and opens the queen's path.} d4 Bd6 {Develops with tempo on the rook.} Re1 Qh4 {Every Black piece heads towards White's king.} g3 Qh3 Be3 Bg4 Qd3 Rae8 Nd2 Re6 {The rook lift brings another attacker.} a4 Qh5", "weight": 3 },
+      { "moves": "exd5 Nxd5 Nxe5 Nxe5 Rxe5 c6 d3 {A modern sideline: White keeps the d-pawn flexible.} Bd6 Re1 Qh4 g3 Qh3 Re4", "weight": 1 }
+    ],
+    "summary": "The Marshall is the most respected gambit in the Ruy Lopez. Black sacrifices the e-pawn for a lead in development and a dangerous kingside attack, and at top level it is so reliable that many White players avoid it with 8.a4 or 8.h3.",
+    "ideas": [
+      "Black's pieces swarm the kingside: ...Bd6, ...Qh4–h3, ...Bg4 and a rook lift via e6 or f6.",
+      "White must defend precisely, often with g3, Be3, Qd3 and Nd2, then return material to reach a safe endgame.",
+      "If White survives the attack, the extra pawn often decides the endgame."
+    ]
+  },
+  {
+    "id": "ruy-open",
+    "name": "Open Defence",
+    "family": "Ruy Lopez",
+    "eco": "C80",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 {Takes the pawn. Black will have to give it back, but gets active piece play.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "d4 {Opens the centre while Black's king is still uncastled.} b5 Bb3 d5 {Defends the knight and keeps a strong centre.} dxe5 Be6 c3 Bc5 Nbd2 O-O Bc2 Bf5 Nb3 Bg6 Nfd4", "weight": 2 },
+      { "moves": "d4 b5 Bb3 d5 dxe5 Be6 c3 Bc5 Nbd2 O-O Bc2 Nxf2 {The Dilworth: Black gives two pieces for a rook and pawns and an attack along the f-file.} Rxf2 f6 exf6 Bxf2+ Kxf2 Qxf6", "weight": 1 },
+      { "moves": "d4 b5 Bb3 d5 dxe5 Be6 Nbd2 Nc5 c3 d4 {Black challenges the centre directly.} Bxe6 Nxe6 cxd4 Ncxd4", "weight": 1 }
+    ],
+    "summary": "In the Open Ruy Lopez Black grabs e4 and gets free, active piece play at the cost of some structural weaknesses. It was a favourite of Korchnoi.",
+    "ideas": [
+      "Black's knight on e4 and pawn on d5 give strong central presence.",
+      "White targets Black's pawns on c7 and the light squares, and uses the e5-pawn to cramp Black.",
+      "Watch for ...Nxf2 sacrifices (the Dilworth) and tactics on the e-file."
+    ]
+  },
+  {
+    "id": "ruy-exchange",
+    "side": "w",
+    "name": "Exchange Variation",
+    "family": "Ruy Lopez",
+    "eco": "C68",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 {Gives up the bishop pair to damage Black's pawn structure.} dxc6 {Recapturing towards the centre opens the d-file and the c8 bishop.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "O-O {Now Nxe5 really is a threat.} f6 {The main way to protect e5.} d4 exd4 Nxd4 c5 Nb3 Qxd1 Rxd1 Bg4 f3 Be6 Nc3 Bd6", "weight": 3 },
+      { "moves": "O-O Bg4 {Pins the knight and indirectly defends e5.} h3 h5 {If hxg4 hxg4 the h-file opens for Black's rook.} d3 Qf6 Nbd2 Ne7 Re1 Ng6", "weight": 2 },
+      { "moves": "O-O Bd6 d4 exd4 Qxd4 f6 Nbd2 Be6", "weight": 1 }
+    ],
+    "summary": "The Exchange Variation trades bishop for knight to give Black doubled c-pawns. White's dream is a king-and-pawn endgame where the healthy kingside majority creates a passed pawn.",
+    "ideas": [
+      "White aims to trade pieces and exploit the 4-vs-3 kingside majority.",
+      "Black has the bishop pair and open lines, so Black wants to keep pieces on and play actively.",
+      "Fischer used this line to great effect."
+    ]
+  },
+  {
+    "id": "ruy-berlin",
+    "name": "Berlin Defence",
+    "family": "Ruy Lopez",
+    "eco": "C65",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 Nf6 {Counterattacks e4 at once instead of asking the bishop with ...a6.}",
+    "popularity": 7,
+    "lines": [
+      { "moves": "d3 {The Anti-Berlin: White simply defends e4 and keeps pieces on.} Bc5 c3 O-O O-O d6 h3 a6 Ba4 Ba7 Re1", "weight": 2 },
+      { "moves": "O-O Nxe4 Re1 {Regains the pawn by pinning down the e-file.} Nd6 Nxe5 Be7 Bf1 Nxe5 Rxe5 O-O d4 Bf6 Re1 Re8 c3 Rxe1 Qxe1 Ne8", "weight": 1 }
+    ],
+    "summary": "The Berlin Defence became famous when Kramnik used it to beat Kasparov in 2000. It is one of the most solid replies to the Ruy Lopez, often leading to an early queen trade.",
+    "ideas": [
+      "Black is happy to trade into an endgame where the bishop pair compensates for the loss of castling rights.",
+      "White often avoids the endgame with 4.d3, keeping a slow Italian-style middlegame.",
+      "In the Berlin endgame White plays on the kingside majority; Black blockades with ...h5, ...Be6 and the king on e8."
+    ]
+  },
+  {
+    "id": "ruy-berlin-endgame",
+    "name": "Berlin Defence, Berlin Wall",
+    "family": "Ruy Lopez",
+    "eco": "C67",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 {Opens lines before Black can castle.} Nd6 Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8 {The queens are off. Black has the bishop pair but has lost the right to castle.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Nc3 Ke8 {The king tucks itself on e8, ready to go to c8 or stay central.} h3 h5 {Stops g4, which would kick the f5-knight.} Bf4 Be7 Rad1 Be6", "weight": 2 },
+      { "moves": "Nc3 Bd7 b3 h6 Bb2 Kc8", "weight": 1 }
+    ],
+    "summary": "The Berlin Wall endgame is a queenless middlegame. White has a kingside pawn majority and the e5 outpost; Black has the bishop pair and a very solid fortress.",
+    "ideas": [
+      "White plays for a kingside break with g4 and f4–f5, or doubles rooks on the d-file.",
+      "Black keeps the king on e8 or c8, plays ...h5 to stop g4, and aims to use the bishops.",
+      "Patient manoeuvring matters more than concrete lines."
+    ]
+  },
+  {
+    "id": "ruy-schliemann",
+    "name": "Schliemann Defence",
+    "family": "Ruy Lopez",
+    "eco": "C63",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 Nc6 Bb5 f5 {An aggressive gambit: Black attacks e4 at once, like a King's Gambit with colours reversed.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "Nc3 {The main line, developing and defending e4 indirectly.} fxe4 Nxe4 d5 Nxe5 dxe4 Nxc6 Qg5 {Hits g2 and the c6-knight's support at once.} Qe2 Nf6 f4 Qxf4 Ne5+ c6 d4 Qh4+ g3 Qh3", "weight": 2 },
+      { "moves": "d3 {The safe approach: White keeps e4 defended and develops.} fxe4 dxe4 Nf6 O-O Bc5 Nc3 d6", "weight": 1 }
+    ],
+    "summary": "The Schliemann (also called the Jaenisch Gambit) is a sharp try for Black to seize the initiative in the Ruy Lopez. It leads to wild tactics if White meets it head-on.",
+    "ideas": [
+      "Black wants to open the f-file and attack along it with rook and queen.",
+      "White's safest approach is calm development with 4.d3; 4.Nc3 leads to forcing lines.",
+      "Black's king can be exposed after ...f5, so precise play is needed."
+    ]
+  },
+  {
+    "id": "italian",
+    "name": "Italian Game",
+    "family": "Italian Game",
+    "eco": "C50",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 {Aims at f7, the weakest point in Black's camp, guarded only by the king.}",
+    "popularity": 9,
+    "summary": "The Italian Game is one of the oldest openings. White develops quickly and aims the bishop at f7. It ranges from quiet manoeuvring to wild gambits.",
+    "ideas": [
+      "White often plays c3 and d4 to take the centre, or d3 for a slow build-up.",
+      "Black chooses between 3...Bc5 (Giuoco Piano) and 3...Nf6 (Two Knights Defence).",
+      "Tactics on f7 are a recurring theme in the opening phase."
+    ]
+  },
+  {
+    "id": "giuoco-piano",
+    "name": "Giuoco Piano",
+    "family": "Italian Game",
+    "eco": "C53",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 {Mirrors White: the bishop aims at f2.}",
+    "popularity": 7,
+    "lines": [
+      { "moves": "c3 {Prepares d4 to build a central pawn duo.} Nf6 d4 {The classical main line, striking in the centre right away.} exd4 cxd4 Bb4+ {Black must give check; otherwise e5 is strong.} Bd2 Bxd2+ Nbxd2 d5 {Black must hit back in the centre before e5 comes.} exd5 Nxd5 Qb3 Nce7 O-O O-O Rfe1 c6", "weight": 2 },
+      { "moves": "c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 {The Moller Attack: White sacrifices a pawn for rapid development.} Nxe4 O-O Bxc3 d5 {The point: White attacks the bishop and opens lines.} Bf6 Re1 Ne7 Rxe4 d6 Bg5 Bxg5 Nxg5", "weight": 1 }
+    ],
+    "summary": "The 'quiet game' is anything but quiet when White plays c3 and d4. The classical lines are full of tactics in the centre.",
+    "ideas": [
+      "White builds a centre with c3 and d4 and hopes to push e5.",
+      "Black must counter in the centre with ...d5 or pressure on e4.",
+      "The Moller Attack (7.Nc3) is a sharp pawn sacrifice for a lead in development."
+    ]
+  },
+  {
+    "id": "giuoco-pianissimo",
+    "name": "Giuoco Pianissimo",
+    "family": "Italian Game",
+    "eco": "C54",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 {The modern main line: White keeps the tension and builds slowly, like a Ruy Lopez.}",
+    "popularity": 7,
+    "lines": [
+      { "moves": "d6 O-O O-O Re1 a6 {Gives the c5-bishop a retreat on a7.} Bb3 Ba7 h3 h6 Nbd2 Re8 Nf1 Be6 {Trading White's strong light-squared bishop.}", "weight": 2 },
+      { "moves": "a6 O-O d6 a4 {Gains queenside space and gives the bishop a retreat on a2.} Ba7 Re1 O-O h3 h6 Nbd2 Re8", "weight": 1 }
+    ],
+    "summary": "The Giuoco Pianissimo ('very quiet game') is the favourite of today's elite. Both sides develop calmly and manoeuvre; the fight is about who can make a useful break first.",
+    "ideas": [
+      "White's typical plan: Re1, Nbd2–f1–g3, h3, and eventually d4 or a kingside attack.",
+      "Black mirrors with ...a6, ...Ba7, ...h6, ...Re8 and looks for ...d5.",
+      "Small details (move order, ...h6, a4) matter a lot."
+    ]
+  },
+  {
+    "id": "evans-gambit",
+    "name": "Evans Gambit",
+    "family": "Italian Game",
+    "eco": "C51",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4 {Offers a pawn to deflect the c5-bishop and gain time for c3 and d4.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Bxb4 c3 {Gains a tempo on the bishop and prepares d4.} Ba5 d4 exd4 O-O Nge7 {Keeps f7 covered and prepares ...d5.} cxd4 d5 {Black gives back the pawn to finish development.} exd5 Nxd5 Ba3 Be6 Bb5", "weight": 3 },
+      { "moves": "Bxb4 c3 Ba5 d4 d6 {Lasker's defence: hold e5 and keep the extra pawn.} Qb3 Qd7 dxe5 Bb6 Nbd2 Na5 Qc2 Nxc4 Nxc4", "weight": 2 },
+      { "moves": "Bxb4 c3 Be7 {A safe retreat, keeping the bishop near the king.} d4 Na5 Be2 exd4 Qxd4 Nf6", "weight": 1 },
+      { "moves": "Bb6 {The Evans Gambit Declined.} a4 a6 Nc3 Nf6 Nd5", "weight": 1 }
+    ],
+    "summary": "A romantic gambit loved by Morphy and revived by Kasparov. White gives a wing pawn to gain time for a big centre and a lead in development.",
+    "ideas": [
+      "White plays c3, d4 and O-O fast, then targets f7 and the uncastled king.",
+      "Black should return the pawn at the right moment to complete development safely.",
+      "The a3–f8 diagonal (Ba3) can stop Black from castling."
+    ]
+  },
+  {
+    "id": "two-knights",
+    "name": "Two Knights Defence",
+    "family": "Italian Game",
+    "eco": "C55",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6 {Develops and counterattacks e4, inviting tactics.}",
+    "popularity": 7,
+    "lines": [
+      { "moves": "d3 {The calm modern approach, defending e4.} Be7 O-O O-O Re1 d6 a4 Na5 Ba2 c5", "weight": 3 },
+      { "moves": "d4 exd4 O-O {The Max Lange-style gambit approach.} Nxe4 Re1 d5 Bxd5 {A pin on the e-file wins material back.} Qxd5 Nc3 Qa5 Nxe4 Be6 Neg5 O-O-O Nxe6 fxe6 Rxe6 Bd6", "weight": 1 },
+      { "moves": "d4 exd4 e5 {The Modern Attack, kicking the knight.} d5 {The best answer: counterattack the bishop.} Bb5 Ne4 Nxd4 Bd7 Bxc6 bxc6 O-O Bc5", "weight": 1 }
+    ],
+    "summary": "The Two Knights is a sharp, counterattacking defence. Black develops quickly and invites White to attack f7 with 4.Ng5.",
+    "ideas": [
+      "4.Ng5 attacks f7 directly and leads to the Knight Attack and the Fried Liver.",
+      "4.d3 keeps things quiet and is the most popular choice at top level.",
+      "4.d4 opens the centre and leads to sharp gambit lines."
+    ]
+  },
+  {
+    "id": "two-knights-ng5",
+    "name": "Knight Attack",
+    "family": "Italian Game",
+    "eco": "C57",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 {Doubles the attack on f7 with knight and bishop.} d5 {The only good defence: block the bishop's diagonal.} exd5",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Na5 {The Polerio Defence: Black gives a pawn but gains time against the bishop.} Bb5+ c6 dxc6 bxc6 Be2 h6 {Kicks the knight and gains more time.} Nf3 e4 Ne5 Bd6 d4 exd3 Nxd3 Qc7", "weight": 3 }
+    ],
+    "summary": "After 4.Ng5 d5 5.exd5 Black must avoid the natural 5...Nxd5 (which allows the Fried Liver) and instead plays 5...Na5, giving a pawn for rapid development.",
+    "ideas": [
+      "Black gains many tempi by chasing White's bishop and knight.",
+      "White keeps the extra pawn but has a lagging development and weakened structure.",
+      "Recapturing with 5...Nxd5 invites the Fried Liver sacrifice on f7."
+    ]
+  },
+  {
+    "id": "fried-liver",
+    "name": "Fried Liver Attack",
+    "family": "Italian Game",
+    "eco": "C57",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5 {Natural, but this allows a famous sacrifice.} Nxf7 {The knight sacrifice that drags Black's king into the open.} Kxf7 Qf3+ {Forks the king and the d5-knight.} Ke6 {The king must defend the knight.} Nc3 {Piles up on the pinned knight.}",
+    "popularity": 3,
+    "side": "w",
+    "lines": [
+      { "moves": "Nb4 {Defends d5 and eyes c2.} a3 Nxc2+ Kd1 Nxa1 Nxd5 {Regains material while keeping a vicious attack on Black's king.} Qh4", "weight": 1 },
+      { "moves": "Nb4 O-O {The most testing: White castles first and brings the rook into the attack.} c6 d4 {Opens the centre to get at Black's king.}", "weight": 2 }
+    ],
+    "summary": "The Fried Liver is a knight sacrifice on f7 that pulls Black's king to e6. It is a classic attacking pattern every club player should know, and the reason Black prefers 5...Na5.",
+    "ideas": [
+      "The pin of the d5-knight against the king is the key tactical idea.",
+      "White brings every piece into the attack: Qf3, Nc3, d4, and rooks to the centre.",
+      "Black can survive with precise defence, but one slip is usually fatal."
+    ]
+  },
+  {
+    "id": "traxler",
+    "name": "Traxler Counterattack",
+    "family": "Italian Game",
+    "eco": "C57",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5 {Ignores the threat to f7 and counterattacks f2.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "Nxf7 Bxf2+ {Black strikes back with a sacrifice of their own.} Kxf2 Nxe4+ Kg1 Qh4 g3 Nxg3 hxg3 Qxg3+ Kf1 Rf8 Qh5", "weight": 2 },
+      { "moves": "Bxf7+ Ke7 Bd5 Rf8 O-O d6 c3", "weight": 1 }
+    ],
+    "summary": "The Traxler (or Wilkes-Barre) is a wild counter-gambit. Instead of defending f7, Black hits f2 and plays for a king hunt.",
+    "ideas": [
+      "Black accepts losing material on f7 in exchange for attacking chances against White's king.",
+      "Lines are extremely concrete: memorise them carefully.",
+      "White's safest try is 5.Bxf7+, keeping material and a calmer game."
+    ]
+  },
+  {
+    "id": "scotch",
+    "side": "w",
+    "name": "Scotch Game",
+    "family": "Scotch Game",
+    "eco": "C45",
+    "moves": "e4 e5 Nf3 Nc6 d4 {Opens the centre immediately.} exd4 Nxd4 {White gets a central knight and free development.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Nf6 {Counterattacks e4.} Nxc6 bxc6 e5 {Kicks the knight before it settles.} Qe7 Qe2 Nd5 c4 Ba6 b3 g6", "weight": 3 },
+      { "moves": "Bc5 {Hits the d4-knight.} Nxc6 Qf6 {A key in-between move threatening mate on f2.} Qd2 dxc6 Nc3 Be6 Na4 Rd8 Bd3 Bd4 O-O", "weight": 2 },
+      { "moves": "Bc5 Be3 Qf6 c3 Nge7 Bc4 Ne5 Be2 Qg6 O-O d6", "weight": 1 },
+      { "moves": "Bc5 Nb3 Bb6 a4 a6 Nc3 d6 Nd5 Ba7", "weight": 1 }
+    ],
+    "summary": "The Scotch clears the centre at once. White gets space and easy development; Black gets active piece play and pressure on e4. Kasparov revived it in the 1990s.",
+    "ideas": [
+      "White aims for a lead in development and a kingside space advantage, often with e5.",
+      "Black counters with ...Nf6 (hitting e4) or ...Bc5 (hitting d4).",
+      "In the Mieses line Black accepts doubled c-pawns for active pieces."
+    ]
+  },
+  {
+    "id": "scotch-gambit",
+    "name": "Scotch Gambit",
+    "family": "Scotch Game",
+    "eco": "C44",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 Nc6 d4 exd4 Bc4 {Develops instead of recapturing, offering a pawn for speed.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Bc5 c3 {Offers another pawn.} Nf6 e5 {Kicks the knight before Black can play ...d5 in peace.} d5 Bb5 Ne4 cxd4 Bb6 Nc3 O-O Be3", "weight": 2 },
+      { "moves": "Nf6 e5 d5 {Counterattacks the bishop.} Bb5 Ne4 Nxd4 Bd7 Bxc6 bxc6 O-O Bc5", "weight": 1 }
+    ],
+    "summary": "In the Scotch Gambit White delays recapturing on d4 to develop quickly. It often transposes to the Two Knights or Giuoco Piano with extra sharpness.",
+    "ideas": [
+      "White uses rapid development and the e5 push to unsettle Black's knight.",
+      "Black's best antidote is the central counter-strike ...d5.",
+      "White can usually regain the pawn on d4 later."
+    ]
+  },
+  {
+    "id": "petrov",
+    "name": "Petrov Defence",
+    "family": "Petrov Defence",
+    "eco": "C42",
+    "moves": "e4 e5 Nf3 Nf6 {Counterattacks e4 instead of defending e5.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Nxe5 d6 {Important: 3...Nxe4? 4.Qe2 is a known trap.} Nf3 Nxe4 d4 d5 Bd3 Nc6 O-O Be7 c4 Nb4 Be2 O-O Nc3 Bf5 a3 Nxc3 bxc3 Nc6 Re1 Re8", "weight": 3 },
+      { "moves": "Nxe5 d6 Nf3 Nxe4 Nc3 {Trades knights to unbalance with opposite-side castling.} Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O", "weight": 2 },
+      { "moves": "d4 {The Steinitz Attack.} Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7 Bxd7 O-O Bd6 c4 c6", "weight": 1 }
+    ],
+    "summary": "The Petrov (Russian Defence) is a symmetrical, rock-solid defence. Black counterattacks e4 and aims for equality with few weaknesses.",
+    "ideas": [
+      "Never copy White blindly: after 3.Nxe5 Black must first play 3...d6.",
+      "Black often sets up a knight on e4 supported by ...d5.",
+      "White's sharpest try is 5.Nc3 with queenside castling."
+    ]
+  },
+  {
+    "id": "philidor",
+    "name": "Philidor Defence",
+    "family": "Philidor Defence",
+    "eco": "C41",
+    "moves": "e4 e5 Nf3 d6 {Defends e5 with a pawn, solid but slightly passive.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "d4 Nf6 Nc3 Nbd7 {The Hanham set-up: Black holds e5 at all costs.} Bc4 Be7 O-O O-O Re1 c6 a4 b6", "weight": 2 },
+      { "moves": "d4 exd4 {Gives up the centre for free piece play.} Nxd4 Nf6 Nc3 Be7 Be2 O-O O-O Re8 f4 Bf8", "weight": 1 }
+    ],
+    "summary": "The Philidor is a compact, solid defence. Black keeps a pawn on e5 and builds a Hanham-style set-up, or gives up the centre for quick development.",
+    "ideas": [
+      "In the Hanham, Black plays ...Nf6, ...Nbd7, ...Be7, ...c6 and holds e5.",
+      "White has more space; play aims at f7 and a queenside or central break.",
+      "Black's typical counterplay is ...b5 and ...exd4 at the right moment."
+    ]
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna Game",
+    "family": "Vienna Game",
+    "eco": "C25",
+    "moves": "e4 e5 Nc3 {Develops the queen's knight first, keeping the f-pawn free for f4.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Nf6 Bc4 Nxe4 {Black uses a fork trick to free the centre.} Qh5 {Threatens mate on f7.} Nd6 Bb3 Nc6 Nb5 g6 Qf3 f5 Qd5 Qe7 Nxc7+ Kd8 Nxa8 b6 {The 'Frankenstein-Dracula' line: White wins a rook, Black traps the knight.}", "weight": 1 },
+      { "moves": "Nf6 g3 {A quiet fianchetto system.} d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bd6 Nf3 O-O O-O", "weight": 2 },
+      { "moves": "Nc6 g3 Bc5 Bg2 d6 Nge2", "weight": 1 }
+    ],
+    "summary": "The Vienna Game is a flexible King's Pawn opening. White develops the queen's knight and keeps the option of a King's Gambit-style f4.",
+    "ideas": [
+      "White's main aggressive idea is f4, opening the f-file.",
+      "Black's freeing move is ...d5; once it is achieved Black is comfortable.",
+      "Quiet set-ups with g3 and Bg2 also give White a lasting game."
+    ]
+  },
+  {
+    "id": "vienna-gambit",
+    "name": "Vienna Gambit",
+    "family": "Vienna Game",
+    "eco": "C29",
+    "gambit": true,
+    "moves": "e4 e5 Nc3 Nf6 f4 {Offers the f-pawn to open the f-file and drive away the f6-knight.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "d5 {The principled reply: strike in the centre.} fxe5 Nxe4 Nf3 Be7 d4 O-O Bd3 f5 exf6 Bxf6 O-O Nc6", "weight": 3 },
+      { "moves": "d5 fxe5 Nxe4 Qf3 Nc6 {Counterattacks e5.} Bb5 Nxc3 bxc3 Qh4+ g3 Qe4+", "weight": 1 }
+    ],
+    "summary": "The Vienna Gambit is a sharp attacking line where White plays an early f4. The main line gives a lively position with chances on the f-file.",
+    "ideas": [
+      "White gains space with e5 and opens the f-file for an attack.",
+      "Black counter-strikes with ...d5 and sets up a knight on e4.",
+      "Watch out for checks on h4 once the f-pawn has moved."
+    ]
+  },
+  {
+    "id": "kings-gambit",
+    "name": "King's Gambit",
+    "family": "King's Gambit",
+    "eco": "C30",
+    "gambit": true,
+    "moves": "e4 e5 f4 {Offers a pawn to deflect e5 and open the f-file. The most romantic opening in chess.}",
+    "popularity": 4,
+    "summary": "The King's Gambit was the favourite opening of the 19th century. White gives up the f-pawn to build a big centre with d4 and attack along the f-file.",
+    "ideas": [
+      "If Black accepts, White aims for d4, Bc4 and O-O with pressure on f7.",
+      "Black can hold the pawn with ...g5, return it with ...d5, or decline with ...Bc5.",
+      "White's king is a little exposed on the e1–h4 diagonal; ...Qh4+ ideas are a constant theme."
+    ]
+  },
+  {
+    "id": "kga",
+    "name": "King's Gambit Accepted",
+    "family": "King's Gambit",
+    "eco": "C33",
+    "moves": "e4 e5 f4 exf4 {Black takes the pawn.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Nf3 {Prevents ...Qh4+.} g5 {Holds on to the extra pawn.} h4 {Undermines the g5-pawn before Black can support it.} g4 Ne5 {The Kieseritzky Gambit.} Nf6 Bc4 d5 exd5 Bd6 d4 Nh5", "weight": 2 },
+      { "moves": "Nf3 d6 {Fischer's defence: stops Ne5 and prepares ...g5.} d4 g5 h4 g4 Ng1", "weight": 2 },
+      { "moves": "Nf3 d5 {Gives the pawn back for easy development.} exd5 Nf6 Bb5+ c6 dxc6 Nxc6 d4 Bd6", "weight": 2 },
+      { "moves": "Bc4 {The Bishop's Gambit: White allows ...Qh4+ but gets a quick attack.} Nf6 Nc3 c6 Bb3 d5 exd5 cxd5 d4 Bd6", "weight": 1 }
+    ],
+    "summary": "After 2...exf4 Black has an extra pawn. The main battle is whether Black can keep it, or whether White's centre and open f-file are worth more.",
+    "ideas": [
+      "3.Nf3 stops ...Qh4+ and prepares d4 and Bc4.",
+      "Black either defends the pawn with ...g5 or gives it back with ...d5 for comfortable development.",
+      "The f4-pawn cramps White's dark-squared bishop until it is regained."
+    ]
+  },
+  {
+    "id": "muzio-gambit",
+    "name": "Muzio Gambit",
+    "family": "King's Gambit",
+    "eco": "C37",
+    "gambit": true,
+    "moves": "e4 e5 f4 exf4 Nf3 g5 Bc4 g4 O-O {Sacrifices the knight for a huge lead in development and the open f-file.}",
+    "popularity": 1,
+    "lines": [
+      "gxf3 Qxf3 Qf6 {The best defence: oppose queens on the f-file.} e5 Qxe5 d3 Bh6 Nc3 Ne7 Bd2 Nbc6 Rae1"
+    ],
+    "summary": "The Muzio is the wildest line of the King's Gambit: White gives up a whole knight on f3 for a raging attack against f7 and Black's king.",
+    "ideas": [
+      "White's pieces stream in: Qxf3, Bxf4, Nc3 and rooks on the e- and f-files.",
+      "Black must return material and coordinate quickly, often with ...Qf6.",
+      "A great line to learn attacking patterns, but risky in practice."
+    ]
+  },
+  {
+    "id": "kgd",
+    "name": "King's Gambit Declined, Classical",
+    "family": "King's Gambit",
+    "eco": "C30",
+    "moves": "e4 e5 f4 Bc5 {Declines the gambit and stops White from castling kingside easily.}",
+    "popularity": 2,
+    "lines": [
+      "Nf3 d6 Nc3 Nf6 Bc4 Nc6 d3",
+      "Nf3 d6 c3 {Prepares d4 to kick the bishop.} Bg4 fxe5 dxe5 Qa4+ Bd7 Qc2"
+    ],
+    "summary": "Declining with 2...Bc5 is a sound practical choice. The bishop eyes g1 so White cannot castle kingside easily, and Black keeps a solid centre.",
+    "ideas": [
+      "The bishop on c5 controls g1 and makes fxe5 risky because of ...Qh4+ ideas.",
+      "White aims for c3 and d4 to blunt the bishop.",
+      "Black develops naturally with ...d6, ...Nf6, ...Nc6."
+    ]
+  },
+  {
+    "id": "falkbeer",
+    "name": "Falkbeer Countergambit",
+    "family": "King's Gambit",
+    "eco": "C31",
+    "gambit": true,
+    "moves": "e4 e5 f4 d5 {Answers a gambit with a counter-gambit, striking at the centre.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "exd5 e4 {The traditional Falkbeer: the e4-pawn cramps White.} d3 Nf6 dxe4 Nxe4 Nf3 Bc5 Qe2 Bf5 Nc3 Qe7 Be3 Bxe3 Qxe3 Nxc3 Qxe7+ Kxe7 bxc3", "weight": 2 },
+      { "moves": "exd5 exf4 {The modern approach, transposing to a King's Gambit Accepted with ...d5 included.} Nf3 Nf6 Bc4 Nxd5 O-O Be7", "weight": 2 }
+    ],
+    "summary": "The Falkbeer hits back at once with 2...d5. Black opens the centre while White's king is still weakened by f4.",
+    "ideas": [
+      "Black wants rapid development and play against White's loose king.",
+      "White usually returns the extra pawn to finish development.",
+      "The e-file and the e1–h4 diagonal are key for Black's counterplay."
+    ]
+  },
+  {
+    "id": "danish-gambit",
+    "name": "Danish Gambit",
+    "family": "Danish Gambit",
+    "eco": "C21",
+    "gambit": true,
+    "moves": "e4 e5 d4 exd4 c3 {Offers a pawn, and maybe two, for a huge lead in development.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "dxc3 Bc4 {White offers a second pawn.} cxb2 Bxb2 {Two bishops rake Black's kingside.} d5 {The Schlechter Defence: give back material to free the game.} Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+ Qd2 Bxd2+ Nxd2 Re8", "weight": 2 },
+      { "moves": "d5 {Declines with a central counter.} exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4+ Nc3", "weight": 2 },
+      { "moves": "dxc3 Nxc3 {Recapturing gives a Göring-style gambit.} Nc6 Nf3 Bb4 Bc4 d6 O-O Bxc3 bxc3", "weight": 1 }
+    ],
+    "summary": "The Danish is an all-out attacking gambit. White sacrifices one or two pawns to get both bishops aiming at Black's king.",
+    "ideas": [
+      "The bishops on c4 and b2 target f7 and g7.",
+      "Black's safest approach is to return material with ...d5.",
+      "White must attack quickly before the material deficit tells."
+    ]
+  },
+  {
+    "id": "latvian-gambit",
+    "name": "Latvian Gambit",
+    "family": "Latvian Gambit",
+    "eco": "C40",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 f5 {A risky King's Gambit with reversed colours, a tempo down.}",
+    "popularity": 1,
+    "lines": [
+      { "moves": "Nxe5 {The most principled reply.} Qf6 {Hits the knight and prepares ...fxe4.} Nc4 fxe4 Nc3 Qf7 Ne3 c6 d3 exd3 Bxd3 d5 O-O", "weight": 2 },
+      { "moves": "Bc4 fxe4 Nxe5 d5 Qh5+ g6 Nxg6 Nf6 Qe5+ Be7", "weight": 1 }
+    ],
+    "summary": "The Latvian is one of the sharpest and most dubious gambits. Black attacks e4 at once and tries to confuse White in wild tactics.",
+    "ideas": [
+      "Black wants to open the f-file and grab the centre with ...fxe4 and ...d5.",
+      "White should play actively: Nxe5 and Nc4 keep the initiative.",
+      "Black's king is weakened, so accurate play from White is usually rewarded."
+    ]
+  },
+  {
+    "id": "elephant-gambit",
+    "name": "Elephant Gambit",
+    "family": "Elephant Gambit",
+    "eco": "C40",
+    "gambit": true,
+    "moves": "e4 e5 Nf3 d5 {Black strikes in the centre immediately, offering a pawn.}",
+    "popularity": 1,
+    "lines": [
+      { "moves": "exd5 e4 {Gains space and kicks the knight.} Qe2 {Pins the e-pawn.} Nf6 d3 Be7 dxe4 O-O Nc3 Re8 Bd2", "weight": 2 },
+      { "moves": "exd5 Bd6 {Develops and defends e5.} d4 e4 Ne5 Nf6 Bc4 O-O O-O", "weight": 1 }
+    ],
+    "summary": "The Elephant Gambit is a rare, provocative reply. Black opens the centre at once, hoping for quick development and surprise value.",
+    "ideas": [
+      "Black tries to use the e4-pawn to cramp White and develop fast.",
+      "White keeps the extra pawn by developing calmly and pinning the e-pawn with Qe2.",
+      "Objectively dubious, but dangerous if White is unprepared."
+    ]
+  }
+]

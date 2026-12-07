@@ -1,0 +1,134 @@
+[
+  {
+    "id": "kings-pawn",
+    "name": "King's Pawn Opening",
+    "family": "King's Pawn Opening",
+    "eco": "B00",
+    "moves": "e4 {Grabs the centre and opens lines for the queen and the light-squared bishop.}",
+    "popularity": 10,
+    "summary": "1.e4 is the most popular first move in chess. It takes space in the centre at once and frees two pieces, leading to open, tactical games.",
+    "ideas": [
+      "Follow up with d4 to build a broad pawn centre when Black allows it.",
+      "Develop the kingside pieces quickly (Nf3, Bc4 or Bb5) and castle early.",
+      "Black chooses the character of the game: symmetrical with 1...e5, asymmetrical with 1...c5, solid with 1...e6 or 1...c6."
+    ]
+  },
+  {
+    "id": "open-game",
+    "name": "Open Game",
+    "family": "Open Game",
+    "eco": "C20",
+    "moves": "e4 e5 {Black mirrors White and stakes an equal claim to the centre.}",
+    "popularity": 9,
+    "summary": "The symmetrical reply 1...e5 leads to the classical Open Games, where both sides fight for d4 and d5 and pieces come out quickly.",
+    "ideas": [
+      "White usually attacks e5 with Nf3, then prepares d4.",
+      "Black defends e5 with ...Nc6 and aims for ...d5 or ...d6 to keep a foothold in the centre.",
+      "Rapid development and early castling matter more than pawn moves."
+    ]
+  },
+  {
+    "id": "kings-knight",
+    "name": "King's Knight Opening",
+    "family": "Open Game",
+    "eco": "C40",
+    "moves": "e4 e5 Nf3 {Develops with tempo by attacking e5.}",
+    "popularity": 9,
+    "summary": "2.Nf3 is White's most natural move: it develops a piece, attacks the e5-pawn and prepares to castle.",
+    "ideas": [
+      "Black's main choice is how to defend e5: ...Nc6 (most common), ...d6 (Philidor) or a counterattack with ...Nf6 (Petrov).",
+      "Gambit players can try ...f5 (Latvian) or ...d5 (Elephant)."
+    ]
+  },
+  {
+    "id": "kings-knight-nc6",
+    "name": "King's Knight Opening, Normal Variation",
+    "family": "Open Game",
+    "eco": "C44",
+    "moves": "e4 e5 Nf3 Nc6 {The most natural defence of e5, developing a piece.}",
+    "popularity": 9,
+    "summary": "After 2...Nc6 White chooses between the Ruy Lopez (3.Bb5), the Italian (3.Bc4) and the Scotch (3.d4), the three great classical openings.",
+    "ideas": [
+      "3.Bb5 pressures the defender of e5; 3.Bc4 eyes f7; 3.d4 opens the centre immediately.",
+      "Black's knight on c6 also supports a later ...d5 break."
+    ]
+  },
+  {
+    "id": "queens-pawn",
+    "name": "Queen's Pawn Opening",
+    "family": "Queen's Pawn Opening",
+    "eco": "A40",
+    "moves": "d4 {Takes the centre with a pawn that is already protected by the queen.}",
+    "popularity": 10,
+    "summary": "1.d4 leads to more strategic, closed positions than 1.e4. The d4-pawn is defended from the start, so White can build up slowly.",
+    "ideas": [
+      "White often adds c4 to attack Black's central pawns from the side.",
+      "Black chooses between the classical 1...d5 and the flexible Indian defences with 1...Nf6."
+    ]
+  },
+  {
+    "id": "queens-pawn-game",
+    "name": "Queen's Pawn Game",
+    "family": "Queen's Pawn Opening",
+    "eco": "D00",
+    "moves": "d4 d5 {The classical, symmetrical answer that blocks White's pawn.}",
+    "popularity": 8,
+    "summary": "After 1.d4 d5 White usually plays 2.c4 (the Queen's Gambit), but the London System and the Blackmar-Diemer Gambit are popular alternatives.",
+    "ideas": [
+      "c4 is the standard lever to challenge d5.",
+      "System players develop with Bf4, e3, Nf3 and c3 regardless of Black's set-up."
+    ]
+  },
+  {
+    "id": "indian-defence",
+    "name": "Indian Defence",
+    "family": "Indian Defence",
+    "eco": "A45",
+    "moves": "d4 Nf6 {Controls e4 with a piece rather than a pawn, keeping options open.}",
+    "popularity": 10,
+    "summary": "1...Nf6 is the gateway to the Indian defences. Black delays committing the central pawns and decides on a structure after seeing White's set-up.",
+    "ideas": [
+      "Against 2.c4 Black can choose the King's Indian, Grünfeld, Nimzo-Indian, Queen's Indian, Benoni and more.",
+      "Black often fianchettoes a bishop and strikes at the centre later with ...c5, ...e5 or ...d5."
+    ]
+  },
+  {
+    "id": "indian-c4",
+    "name": "Indian Game, 2.c4",
+    "family": "Indian Defence",
+    "eco": "A50",
+    "moves": "d4 Nf6 c4 {Grabs more space and prepares Nc3 and e4.}",
+    "popularity": 9,
+    "summary": "With 2.c4 White aims to dominate the centre with e4 next. Black must decide how to contest it.",
+    "ideas": [
+      "2...e6 heads for the Nimzo-Indian, Queen's Indian, Bogo-Indian or Catalan.",
+      "2...g6 leads to the King's Indian or Grünfeld; 2...c5 to the Benoni and Benko; 2...e5 is the Budapest Gambit."
+    ]
+  },
+  {
+    "id": "indian-e6",
+    "name": "Indian Game, 2...e6",
+    "family": "Indian Defence",
+    "eco": "E00",
+    "moves": "d4 Nf6 c4 e6 {Opens the f8 bishop and keeps ...d5 or ...Bb4 in reserve.}",
+    "popularity": 8,
+    "summary": "2...e6 is the flexible base for the Nimzo-Indian, Queen's Indian, Bogo-Indian and Catalan, and can also transpose to the Queen's Gambit Declined.",
+    "ideas": [
+      "3.Nc3 allows the Nimzo-Indian pin ...Bb4.",
+      "3.Nf3 avoids the pin and is met by ...b6 or ...Bb4+; 3.g3 is the Catalan."
+    ]
+  },
+  {
+    "id": "indian-g6",
+    "name": "Indian Game, 2...g6",
+    "family": "Indian Defence",
+    "eco": "E60",
+    "moves": "d4 Nf6 c4 g6 {Prepares ...Bg7, aiming the bishop down the long diagonal.}",
+    "popularity": 8,
+    "summary": "2...g6 prepares a kingside fianchetto. After 3.Nc3 Black chooses between the King's Indian (...Bg7 and ...d6) and the Grünfeld (...d5).",
+    "ideas": [
+      "Black allows White a big centre and plans to attack it later.",
+      "The g7-bishop becomes a key piece in both the King's Indian and the Grünfeld."
+    ]
+  }
+]

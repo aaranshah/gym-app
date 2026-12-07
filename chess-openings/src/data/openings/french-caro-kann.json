@@ -1,0 +1,254 @@
+[
+  {
+    "id": "french",
+    "name": "French Defence",
+    "family": "French Defence",
+    "eco": "C00",
+    "moves": "e4 e6 {Prepares ...d5 with the pawn already supported.} d4 d5 {Challenges e4 directly.}",
+    "popularity": 8,
+    "summary": "The French is a solid, strategic defence. Black accepts a slightly cramped position and a passive light-squared bishop in return for a rock-solid pawn chain and clear counterplay.",
+    "ideas": [
+      "Black's key breaks are ...c5 (attacking d4) and ...f6 (attacking e5).",
+      "White usually gains space with e5 and attacks on the kingside.",
+      "The light-squared bishop on c8 is Black's 'problem piece'; trading it or activating it via ...b6–a6 or ...Bd7–b5 is a common theme."
+    ]
+  },
+  {
+    "id": "french-winawer",
+    "side": "b",
+    "name": "Winawer Variation",
+    "family": "French Defence",
+    "eco": "C15",
+    "moves": "e4 e6 d4 d5 Nc3 Bb4 {Pins the knight and pressures e4.} e5 {Gains space and blocks the centre.} c5 {Hits the base of White's pawn chain.} a3 {Forces Black to decide about the bishop.} Bxc3+ bxc3 {White gets the bishop pair but doubled c-pawns.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Ne7 Qg4 {Attacks g7, which lost its defender when the bishop left.} Qc7 {The Poisoned Pawn: Black lets g7 and h7 go for central counterplay.} Qxg7 Rg8 Qxh7 cxd4 Ne2 Nbc6 f4 Bd7 Qd3 dxc3", "weight": 2 },
+      { "moves": "Ne7 Qg4 O-O {The solid alternative: castle into it.} Bd3 Nbc6 Qh5 Ng6 Nf3 Qc7", "weight": 1 },
+      { "moves": "Ne7 Nf3 {The positional approach.} Bd7 a4 Qa5 Qd2 Nbc6 Be2", "weight": 2 }
+    ],
+    "summary": "The Winawer is the sharpest French. Black trades the dark-squared bishop to damage White's pawns, leading to unbalanced positions where both sides have chances.",
+    "ideas": [
+      "White has the bishop pair and attacks the weakened dark squares on the kingside (g7).",
+      "Black targets the doubled c-pawns and pressures d4 and c3.",
+      "In the Poisoned Pawn Black gives kingside pawns for central counterplay and the c3-pawn."
+    ]
+  },
+  {
+    "id": "french-classical",
+    "name": "Classical Variation",
+    "family": "French Defence",
+    "eco": "C11",
+    "moves": "e4 e6 d4 d5 Nc3 Nf6 {Develops and pressures e4.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "e5 {The Steinitz: White gains space and kicks the knight.} Nfd7 f4 c5 Nf3 Nc6 Be3 a6 Qd2 b5 dxc5 Bxc5", "weight": 2 },
+      { "moves": "Bg5 Be7 e5 Nfd7 Bxe7 Qxe7 f4 O-O Nf3 c5 Qd2 Nc6 O-O-O", "weight": 2 },
+      { "moves": "Bg5 Bb4 {The MacCutcheon: a counter-pin.} e5 h6 Bd2 Bxc3 bxc3 Ne4 Qg4 g6 Bd3 Nxd2 Kxd2 c5", "weight": 1 },
+      { "moves": "Bg5 dxe4 {The Burn Variation: Black releases the tension for free development.} Nxe4 Be7 Bxf6 Bxf6 Nf3 Nd7 c3 O-O", "weight": 1 }
+    ],
+    "summary": "The Classical French develops the knight to f6 and pressures e4. White usually closes the centre with e5, leading to typical French pawn-chain battles.",
+    "ideas": [
+      "After e5 Nfd7, Black attacks the chain with ...c5 and ...f6.",
+      "White supports e5 with f4 and Nf3, and can castle long for a kingside attack.",
+      "The Burn Variation (...dxe4) gives a quieter, more open game."
+    ]
+  },
+  {
+    "id": "french-rubinstein",
+    "name": "Rubinstein Variation",
+    "family": "French Defence",
+    "eco": "C10",
+    "moves": "e4 e6 d4 d5 Nc3 dxe4 {Gives up the centre for a solid position with no weaknesses.} Nxe4 Nd7 {Prepares ...Ngf6 so that a trade on f6 can be met with a knight recapture.}",
+    "popularity": 2,
+    "lines": [
+      "Nf3 Ngf6 Nxf6+ Nxf6 c3 c5 Be3 cxd4 Nxd4 Be7"
+    ],
+    "summary": "The Rubinstein is a solid way to avoid the sharp Winawer and Classical. Black trades on e4 and aims for a compact position with ...c5 later.",
+    "ideas": [
+      "Black's plan is ...Ngf6, ...c5 and quick development.",
+      "White has more space and a slight lead in development.",
+      "Black's light-squared bishop often goes to b7."
+    ]
+  },
+  {
+    "id": "french-tarrasch",
+    "name": "Tarrasch Variation",
+    "family": "French Defence",
+    "eco": "C03",
+    "moves": "e4 e6 d4 d5 Nd2 {Defends e4 while avoiding the Winawer pin.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "c5 {Strikes at the centre at once.} exd5 Qxd5 {Centralises the queen.} Ngf3 cxd4 Bc4 Qd6 O-O Nf6 Nb3 Nc6 Nbxd4 Nxd4 Nxd4 a6 Re1 Qc7", "weight": 2 },
+      { "moves": "c5 Ngf3 Nc6 exd5 exd5 Bb5 Bd6 dxc5 Bxc5 O-O Ne7 Nb3 Bd6", "weight": 1 },
+      { "moves": "Nf6 e5 Nfd7 Bd3 c5 c3 Nc6 Ne2 cxd4 cxd4 f6 exf6 Nxf6 Nf3 Bd6 O-O", "weight": 2 },
+      { "moves": "Be7 {A flexible waiting move.} Ngf3 Nf6 Bd3 c5 e5 Nfd7", "weight": 1 }
+    ],
+    "summary": "The Tarrasch (3.Nd2) is a solid, positional answer to the French. White avoids pins on c3 and often aims to saddle Black with an isolated d-pawn.",
+    "ideas": [
+      "After ...c5 and exd5, Black may get an isolated queen's pawn: White blockades it; Black uses active pieces.",
+      "In the 3...Nf6 line White gets a big centre with e5, c3 and f4 ideas.",
+      "The d2-knight blocks the c1-bishop, so White develops more slowly."
+    ]
+  },
+  {
+    "id": "french-advance",
+    "name": "Advance Variation",
+    "family": "French Defence",
+    "eco": "C02",
+    "moves": "e4 e6 d4 d5 e5 {Gains space and cramps Black's kingside.} c5 {Attacks the base of the pawn chain.} c3 {Supports d4.} Nc6 {More pressure on d4.} Nf3",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Qb6 {Piles up on d4 and eyes b2.} a3 {Prepares b4 to gain queenside space.} c4 Nbd2 Na5 Rb1 Bd7 h4", "weight": 2 },
+      { "moves": "Bd7 Be2 Nge7 Na3 cxd4 cxd4 Nf5 Nc2 Qb6 O-O", "weight": 2 },
+      { "moves": "Qb6 Be2 cxd4 cxd4 Nh6 {The knight heads to f5 to hit d4.} b3 Nf5 Bb2 Bb4+ Kf1", "weight": 1 }
+    ],
+    "summary": "In the Advance Variation White pushes e5 to gain space at once. The fight revolves around the d4-pawn, the base of White's chain.",
+    "ideas": [
+      "Black piles up on d4 with ...c5, ...Nc6, ...Qb6 and ...Nge7–f5.",
+      "White defends d4 and seeks kingside space, or offers the Milner-Barry Gambit.",
+      "Black sometimes closes the queenside with ...c4 and plays for ...f6."
+    ]
+  },
+  {
+    "id": "milner-barry",
+    "name": "Milner-Barry Gambit",
+    "family": "French Defence",
+    "eco": "C02",
+    "gambit": true,
+    "moves": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 {Allows Black to win d4 in exchange for rapid development.}",
+    "popularity": 1,
+    "lines": [
+      "cxd4 cxd4 Bd7 O-O Nxd4 {Black accepts the gambit.} Nxd4 Qxd4 Nc3 a6 Qe2 Ne7 Kh1"
+    ],
+    "summary": "The Milner-Barry Gambit sacrifices the d-pawn in the Advance French. White gets a lead in development and attacking chances on the kingside and in the centre.",
+    "ideas": [
+      "White uses Nc3–b5 or Re1 and Rd1 ideas to harass Black's queen.",
+      "Black should not grab more pawns (e5) and must complete development.",
+      "Beware of ...Qxe5 grabs that open lines towards Black's own king."
+    ]
+  },
+  {
+    "id": "french-exchange",
+    "side": "w",
+    "name": "Exchange Variation",
+    "family": "French Defence",
+    "eco": "C01",
+    "moves": "e4 e6 d4 d5 exd5 {Opens the position and frees Black's light-squared bishop.} exd5",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Bd3 Nc6 c3 Bd6 Ne2 Nge7 Bf4 Bf5", "weight": 1 },
+      { "moves": "Nf3 Bd6 c4 {Creates imbalance with an IQP-type structure.} Nf6 Nc3 O-O Be2 dxc4 Bxc4 Bg4", "weight": 1 }
+    ],
+    "summary": "The Exchange French creates a symmetrical structure. White aims for easy development; to play for a win, someone has to create imbalance with c4 or opposite-side castling.",
+    "ideas": [
+      "Black's problem bishop on c8 is freed immediately.",
+      "c4 by White leads to isolated-pawn positions.",
+      "Symmetrical positions reward quick, accurate development."
+    ]
+  },
+  {
+    "id": "caro-kann",
+    "name": "Caro-Kann Defence",
+    "family": "Caro-Kann Defence",
+    "eco": "B10",
+    "moves": "e4 c6 {Prepares ...d5 while keeping the c8-bishop free.} d4 d5",
+    "popularity": 8,
+    "summary": "The Caro-Kann is a solid defence that supports ...d5 with the c-pawn. Unlike the French, the light-squared bishop can develop outside the pawn chain.",
+    "ideas": [
+      "Black aims for a healthy pawn structure and a good endgame.",
+      "The light-squared bishop usually develops to f5 or g4 before ...e6.",
+      "Black often breaks with ...c5 later, gaining a tempo on the c-pawn."
+    ]
+  },
+  {
+    "id": "caro-advance",
+    "side": "w",
+    "name": "Advance Variation",
+    "family": "Caro-Kann Defence",
+    "eco": "B12",
+    "moves": "e4 c6 d4 d5 e5 {Gains space, cramping Black's knights.} Bf5 {Develops the bishop outside the chain before ...e6.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Nf3 {The Short System: calm development.} e6 Be2 c5 {Black strikes at d4, even though it costs a tempo.} Be3 Nd7 O-O Ne7 c4", "weight": 3 },
+      { "moves": "Nc3 e6 g4 {The aggressive Bayonet: White chases the f5-bishop.} Bg6 Nge2 c5 h4 h5 Nf4 Bh7", "weight": 2 },
+      { "moves": "h4 {Gains space and threatens h5 to trap the bishop.} h5 c4 e6 Nc3 Ne7 Nge2 dxc4", "weight": 1 }
+    ],
+    "summary": "The Advance Caro-Kann is a space-gaining system. White pushes e5 and tries to harass the f5-bishop; Black counters with ...e6 and ...c5.",
+    "ideas": [
+      "Black's thematic break is ...c5, attacking d4.",
+      "White can attack the f5-bishop with g4 and h4, gaining kingside space.",
+      "The calm Short System (Nf3, Be2, O-O) aims for a small, lasting edge."
+    ]
+  },
+  {
+    "id": "caro-classical",
+    "name": "Classical Variation",
+    "family": "Caro-Kann Defence",
+    "eco": "B18",
+    "moves": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 {Develops the bishop with tempo on the e4-knight.}",
+    "popularity": 6,
+    "lines": [
+      "Ng3 Bg6 h4 {Threatens h5, trapping the bishop.} h6 Nf3 Nd7 h5 {Fixes Black's kingside pawns.} Bh7 Bd3 Bxd3 Qxd3 e6 Bd2 Ngf6 O-O-O Be7 Kb1 O-O"
+    ],
+    "summary": "The Classical Caro-Kann is the main line. Black develops the bishop to f5 and accepts a slight space disadvantage for a very solid structure.",
+    "ideas": [
+      "White gains space with h4–h5 and often castles queenside.",
+      "Black completes development with ...e6, ...Nd7, ...Ngf6, ...Be7 and castles.",
+      "Endgames often favour Black thanks to the solid pawns."
+    ]
+  },
+  {
+    "id": "caro-karpov",
+    "name": "Karpov Variation",
+    "family": "Caro-Kann Defence",
+    "eco": "B17",
+    "moves": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7 {Prepares ...Ngf6 so that a trade on f6 can be met by the other knight.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Ng5 {A tricky line aiming at f7 and e6.} Ngf6 Bd3 e6 N1f3 Bd6 Qe2 h6 Ne4 Nxe4 Qxe4 Qc7", "weight": 2 },
+      { "moves": "Nf3 Ngf6 Nxf6+ Nxf6 c3 Bg4 h3 Bxf3 Qxf3", "weight": 1 }
+    ],
+    "summary": "The Karpov Variation (4...Nd7) is ultra-solid. Black keeps a healthy structure and aims to trade a pair of knights.",
+    "ideas": [
+      "Black prepares ...Ngf6 and avoids doubled pawns after Nxf6+.",
+      "Beware of Ng5 ideas: ...h6 must be timed carefully because of sacrifices on e6 and f7.",
+      "Black's later freeing moves are ...c5 or ...e5."
+    ]
+  },
+  {
+    "id": "caro-panov",
+    "name": "Panov Attack",
+    "family": "Caro-Kann Defence",
+    "eco": "B14",
+    "moves": "e4 c6 d4 d5 exd5 cxd5 c4 {Attacks d5 and creates an isolated-queen's-pawn structure.} Nf6 Nc3",
+    "popularity": 4,
+    "lines": [
+      { "moves": "e6 Nf3 Be7 cxd5 Nxd5 Bd3 Nc6 O-O O-O Re1 Bf6", "weight": 2 },
+      { "moves": "Nc6 Nf3 Bg4 {Pressures d4 at once.} cxd5 Nxd5 Qb3 Bxf3 gxf3 e6 Qxb7 Nxd4 Bb5+ Nxb5 Qc6+ Ke7 Qxb5", "weight": 1 },
+      { "moves": "g6 {Black fianchettoes and targets d4.} Qb3 Bg7 cxd5 O-O Be2 Nbd7", "weight": 1 }
+    ],
+    "summary": "The Panov Attack turns the Caro-Kann into an open game, often with an isolated d-pawn for White. White gets active pieces and attacking chances.",
+    "ideas": [
+      "White's isolated d-pawn supports outposts on e5 and c5 and a kingside attack.",
+      "Black blockades on d5 and trades pieces to reach a good endgame.",
+      "The position resembles the Queen's Gambit Accepted and Nimzo-Indian IQP lines."
+    ]
+  },
+  {
+    "id": "caro-exchange",
+    "name": "Exchange Variation",
+    "family": "Caro-Kann Defence",
+    "eco": "B13",
+    "moves": "e4 c6 d4 d5 exd5 cxd5 Bd3 {A quiet set-up resembling a reversed Queen's Gambit Declined Exchange.}",
+    "popularity": 2,
+    "lines": [
+      "Nc6 c3 Nf6 Bf4 Bg4 Qb3 Qd7 Nd2 e6 Ngf3 Bd6"
+    ],
+    "summary": "The Exchange Caro-Kann gives a symmetrical structure where White has an extra tempo and plays for a slow kingside attack or minority play.",
+    "ideas": [
+      "White's pieces go to d3, f4, f3 and b3; Black's to c6, f6, g4 and d6.",
+      "Black often plays a minority attack with ...b5–b4.",
+      "Queen trades help Black reach a level endgame."
+    ]
+  }
+]
