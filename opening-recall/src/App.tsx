@@ -1,6 +1,9 @@
 import { useEffect, useState } from 'react';
 import { LearnView } from './components/LearnView';
 import { LibraryPage } from './components/LibraryPage';
+import { DrillView } from './components/DrillView';
+import { PlayView } from './components/PlayView';
+import { SettingsPage } from './components/SettingsPage';
 import { ReviewView } from './components/ReviewView';
 import { TodayPage } from './components/TodayPage';
 import { RepertoirePage } from './components/RepertoirePage';
@@ -151,8 +154,12 @@ export function App() {
           <RepertoirePage onLibrary={() => go('library')} onRelearn={startRelearn} />
         ) : tab === 'library' ? (
           <LibraryPage selectedId={libSel} onSelect={setLibSel} />
+        ) : tab === 'play' ? (
+          <PlayView />
+        ) : tab === 'drill' ? (
+          <DrillView />
         ) : (
-          <p className="muted">Coming next.</p>
+          <SettingsPage />
         )}
       </main>
     </div>

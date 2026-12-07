@@ -5,6 +5,7 @@ import { Board } from './Board';
 import { cgColor, inCheck, legalDests, squaresToMove } from '../lib/board';
 import { turnOf, type Color, type PlayedMove } from '../lib/pos';
 import { useSettings } from '../lib/store';
+import { useKeys } from '../lib/keys';
 
 interface Props {
   fen: string;
@@ -25,6 +26,7 @@ const NO_DESTS = new Map<Key, Key[]>();
 export function GameBoard({ fen, color, lastMove, canMove, shapes, expectedSan, sync, onMove, children }: Props) {
   const settings = useSettings();
   const [flipped, setFlipped] = useState(false);
+  useKeys({ f: () => setFlipped((x) => !x) });
   const dests = useMemo(() => (canMove ? legalDests(fen) : NO_DESTS), [fen, canMove]);
   const orientation = flipped ? cgColor(color === 'w' ? 'b' : 'w') : cgColor(color);
   const [rejected, setRejected] = useState(0);
