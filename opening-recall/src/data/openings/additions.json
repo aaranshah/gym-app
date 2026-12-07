@@ -35,7 +35,7 @@
         "weight": 2
       },
       {
-        "moves": "c5 e3 cxd4 exd4 a6 Nf3 Nc6 Bd3 Bg4 O-O",
+        "moves": "c5 e3 cxd4 exd4 a6 Nf3 Nc6 Be2 Bg4 O-O",
         "weight": 2
       },
       {
@@ -63,7 +63,7 @@
     "side": "b",
     "lines": [
       {
-        "moves": "dxe5 Nc6 Nf3 Qe7 Qd5 {Defends e5 and stops ...Qb4+ tricks.} f6 exf6 Nxf6 Qb3 d5 Nc3 Be6",
+        "moves": "dxe5 Nc6 Nf3 Qe7 Qd5 {Defends e5 and stops ...Qb4+ tricks.} f6 exf6 Nxf6 Qb3 d5 Nc3 Bd7 {Covers b7 indirectly by preparing ...Na5 and ...Bc6.}",
         "weight": 2
       },
       {
