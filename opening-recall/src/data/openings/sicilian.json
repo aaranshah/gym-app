@@ -1,0 +1,293 @@
+[
+  {
+    "id": "sicilian",
+    "name": "Sicilian Defence",
+    "family": "Sicilian Defence",
+    "eco": "B20",
+    "moves": "e4 c5 {Fights for d4 from the side, creating an unbalanced position from move one.}",
+    "popularity": 10,
+    "summary": "The Sicilian is the most popular and most combative reply to 1.e4. Black controls d4 with a wing pawn, so the position is asymmetrical and both sides play for a win.",
+    "ideas": [
+      "In the Open Sicilian (Nf3 and d4) White trades a centre pawn for a lead in development; Black gets the half-open c-file and an extra central pawn.",
+      "White often castles queenside and storms the kingside; Black counterattacks on the queenside.",
+      "Anti-Sicilians (Alapin, Smith-Morra, Grand Prix, Closed) avoid the main theory."
+    ]
+  },
+  {
+    "id": "sicilian-open-d6",
+    "side": "b",
+    "name": "Open Sicilian, 2...d6",
+    "family": "Sicilian Defence",
+    "eco": "B54",
+    "moves": "e4 c5 Nf3 d6 {Prepares ...Nf6 without allowing e5.} d4 {Opens the centre.} cxd4 Nxd4 Nf6 {Attacks e4, forcing Nc3.} Nc3 {Defends e4. Now Black chooses the system.}",
+    "popularity": 9,
+    "summary": "The starting point of the Najdorf, Dragon and Scheveningen. Black has traded the c-pawn for White's d-pawn and now picks a set-up.",
+    "ideas": [
+      "5...a6 is the Najdorf, 5...g6 the Dragon, 5...e6 the Scheveningen.",
+      "Black's central majority (d6 and e7 pawns) is a long-term asset."
+    ]
+  },
+  {
+    "id": "najdorf",
+    "name": "Najdorf Variation",
+    "family": "Sicilian Defence",
+    "eco": "B90",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 {A useful, flexible move: it controls b5 and prepares ...e5 or ...b5.}",
+    "popularity": 9,
+    "lines": [
+      { "moves": "Be2 {The quiet Opocensky line.} e5 {Kicks the knight and claims d4.} Nb3 Be7 O-O O-O Be3 Be6 Qd2 Nbd7 a4 Rc8", "weight": 2 },
+      { "moves": "h3 {A modern line preparing g4.} e5 Nde2 h5 g3 Be6 Bg2 Nbd7 a4 Be7", "weight": 1 },
+      { "moves": "Bc4 {The Sozin (Fischer's favourite): the bishop aims at e6 and f7.} e6 Bb3 b5 O-O Be7 Qf3 Qc7 Qg3 O-O Bh6 Ne8", "weight": 1 },
+      { "moves": "f4 {Gains space and prepares e5 or f5.} e5 Nf3 Nbd7 a4 Be7 Bd3 O-O O-O", "weight": 1 }
+    ],
+    "summary": "The Najdorf is the 'Cadillac' of the Sicilian: the choice of Fischer and Kasparov. The quiet 5...a6 keeps every option open and leads to some of the richest positions in chess.",
+    "ideas": [
+      "Black's main plans are ...e5 (gaining space and d4 control) or ...e6 with ...b5 queenside expansion.",
+      "The d5-square is the key strategic point after ...e5: White wants a knight there, Black wants to control it.",
+      "White can choose sharp attacks (6.Bg5, 6.Be3) or positional lines (6.Be2, 6.h3)."
+    ]
+  },
+  {
+    "id": "najdorf-english-attack",
+    "name": "Najdorf, English Attack",
+    "family": "Sicilian Defence",
+    "eco": "B90",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 {Prepares f3, Qd2, O-O-O and a kingside pawn storm.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "e5 Nb3 Be6 f3 {Supports e4 and prepares g4.} Be7 Qd2 O-O O-O-O Nbd7 g4 b5 {A race: both sides throw pawns at the enemy king.} g5 b4 Ne2 Ne8", "weight": 3 },
+      { "moves": "e6 f3 b5 g4 h6 Qd2 Nbd7 O-O-O Bb7", "weight": 2 },
+      { "moves": "Ng4 {Chases the e3-bishop before White can play f3.} Bg5 h6 Bh4 g5 Bg3 Bg7", "weight": 1 }
+    ],
+    "summary": "The English Attack is White's most popular weapon against the Najdorf: opposite-side castling and a pawn storm with g4–g5.",
+    "ideas": [
+      "White: Be3, f3, Qd2, O-O-O, then g4–g5 to drive away the f6-knight.",
+      "Black: ...b5–b4 and pressure down the c-file against White's king.",
+      "Speed is everything: count tempi in the pawn race."
+    ]
+  },
+  {
+    "id": "najdorf-bg5",
+    "name": "Najdorf, Main Line 6.Bg5",
+    "family": "Sicilian Defence",
+    "eco": "B96",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 {Pins the knight and prepares f4 and Qf3.} e6 f4 {Threatens e5 to exploit the pin.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Be7 Qf3 Qc7 O-O-O Nbd7 g4 b5 Bxf6 Nxf6 g5 Nd7 f5", "weight": 2 },
+      { "moves": "Qb6 {The Poisoned Pawn: Black grabs b2 and dares White to prove compensation.} Qd2 Qxb2 Rb1 Qa3 f5 Nc6 fxe6 fxe6 Nxc6 bxc6 e5 dxe5 Bxf6 gxf6 Ne4 Be7", "weight": 2 },
+      { "moves": "h6 {The modern 'Gelfand' move, kicking the bishop.} Bh4 Qb6 a3 Be7 Bf2 Qc7 Qf3 Nbd7 O-O-O b5", "weight": 1 }
+    ],
+    "summary": "The classical main line of the Najdorf. White develops aggressively with Bg5 and f4 and threatens e5; Black can grab a pawn in the famous Poisoned Pawn Variation.",
+    "ideas": [
+      "White wants e5 or f5 to break open Black's position while the king is in the centre.",
+      "In the Poisoned Pawn, Black's queen raids b2 and a3; White gets a big lead in development.",
+      "Black's counterplay comes from ...b5, ...Bb7 and pressure on e4."
+    ]
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon Variation",
+    "family": "Sicilian Defence",
+    "eco": "B70",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 {Prepares ...Bg7. The pawn chain d6–e7–f7–g6–h7 resembles a dragon's back.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Be2 {The Classical Dragon: quiet development and kingside castling.} Bg7 O-O O-O Be3 Nc6 Nb3 Be6 f4 Qc8 Kh1 Rd8", "weight": 1 },
+      { "moves": "Be3 Bg7 f3 {The Yugoslav Attack begins.} O-O Qd2 Nc6 Bc4 {Targets f7 and stops ...d5.} Bd7 O-O-O Rc8 Bb3 Ne5 h4 h5", "weight": 3 },
+      { "moves": "Be3 Bg7 f3 O-O Qd2 Nc6 O-O-O {Allows a central strike.} d5 {Black opens the centre while White's king is on the queenside.} exd5 Nxd5 Nxc6 bxc6 Bd4 e5 Bc5 Be6 Ne4", "weight": 2 }
+    ],
+    "summary": "The Dragon is one of the sharpest openings in chess. Black's bishop on g7 bites down the long diagonal, and White usually responds with the all-out Yugoslav Attack.",
+    "ideas": [
+      "The g7-bishop is Black's best piece; keep it alive and trade White's dark-squared bishop if possible.",
+      "In the Yugoslav Attack White plays Be3, f3, Qd2, O-O-O, then h4–h5 to open the h-file.",
+      "Black counterattacks with ...Rc8, ...Ne5–c4 and exchange sacrifices on c3."
+    ]
+  },
+  {
+    "id": "accelerated-dragon",
+    "name": "Accelerated Dragon",
+    "family": "Sicilian Defence",
+    "eco": "B35",
+    "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6 {Fianchettoes before ...d6, saving a tempo for ...d5 in some lines.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Nc3 Bg7 Be3 Nf6 Bc4 Qa5 {Pins the c3-knight and pressures e4.} O-O O-O Bb3 d6 h3 Bd7", "weight": 2 },
+      { "moves": "c4 {The Maroczy Bind: c4 and e4 clamp down on d5.} Nf6 Nc3 d6 Be2 Nxd4 {Trading pieces relieves Black's cramped position.} Qxd4 Bg7 Be3 O-O Qd2 Be6 Rc1 Qa5 f3 Rfc8 b3 a6", "weight": 2 },
+      { "moves": "c4 Bg7 Be3 Nf6 Nc3 Ng4 {The Gurgenidze idea: harass the e3-bishop.} Qxg4 Nxd4 Qd1 Ne6 Rc1", "weight": 1 }
+    ],
+    "summary": "The Accelerated Dragon delays ...d6 so that Black can sometimes play ...d5 in one move. White's most testing reply is the Maroczy Bind with c4.",
+    "ideas": [
+      "Black avoids the Yugoslav Attack because ...d5 comes faster.",
+      "Against the Maroczy Bind Black trades pieces and waits for ...b5 or ...f5 breaks.",
+      "White's space advantage is long-term; Black must be patient."
+    ]
+  },
+  {
+    "id": "sveshnikov",
+    "name": "Sveshnikov Variation",
+    "family": "Sicilian Defence",
+    "eco": "B33",
+    "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 {Kicks the knight and claims space, accepting a hole on d5.} Ndb5 {Threatens Nxd6+.} d6 Bg5 a6 Na3 b5 {Gains space and kicks the knight away from c4.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Bxf6 {Removes a defender of d5.} gxf6 {Black accepts doubled pawns for the bishop pair and central control.} Nd5 f5 {Undermines e4 at once.} Bd3 Be6 O-O Bxd5 exd5 Ne7 c3 Bg7", "weight": 3 },
+      { "moves": "Nd5 Be7 Bxf6 Bxf6 c3 O-O Nc2 Bg5 a4 bxa4 Rxa4 a5", "weight": 2 }
+    ],
+    "summary": "The Sveshnikov is a dynamic, modern Sicilian that Carlsen made famous. Black accepts a backward d-pawn and a hole on d5 for active pieces and the bishop pair.",
+    "ideas": [
+      "White's strategic goal is to plant a knight on d5 and keep it there.",
+      "Black breaks with ...f5 to attack e4 and activate the pieces.",
+      "The misplaced a3-knight is a key factor: White spends time bringing it back via c2 or b1."
+    ]
+  },
+  {
+    "id": "taimanov",
+    "name": "Taimanov Variation",
+    "family": "Sicilian Defence",
+    "eco": "B48",
+    "moves": "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 {Develops and challenges the d4-knight.} Nc3 Qc7 {Controls e5 and keeps options flexible.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Be3 a6 Qd2 Nf6 O-O-O {The English Attack set-up.} Bb4 f3 Ne5 Nb3 b5", "weight": 2 },
+      { "moves": "Be2 a6 O-O Nf6 Be3 Bb4 Na4 Be7 Nxc6 bxc6 Nb6 Rb8 Nxc8 Qxc8", "weight": 2 },
+      { "moves": "g3 a6 Bg2 Nf6 O-O", "weight": 1 }
+    ],
+    "summary": "The Taimanov is a flexible Sicilian where Black delays ...d6 and keeps the pieces mobile. It suits players who like manoeuvring and counterattacks.",
+    "ideas": [
+      "Black's pieces go to c7, c6, f6 and often b4 to pressure e4.",
+      "...a6 and ...b5 give queenside space; ...d5 or ...d6 decide the structure later.",
+      "White often attacks with Be3, Qd2, O-O-O and f3–g4."
+    ]
+  },
+  {
+    "id": "kan",
+    "name": "Kan Variation",
+    "family": "Sicilian Defence",
+    "eco": "B41",
+    "moves": "e4 c5 Nf3 e6 d4 cxd4 Nxd4 a6 {Takes b5 away from White's pieces and keeps total flexibility.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Bd3 Bc5 Nb3 Ba7 O-O Nc6 Qe2 d6 Be3", "weight": 2 },
+      { "moves": "c4 {Sets up a Maroczy Bind.} Nf6 Nc3 Bb4 Bd3 Nc6 Nxc6 dxc6", "weight": 1 }
+    ],
+    "summary": "The Kan (or Paulsen) is the most flexible Sicilian. Black plays ...a6 and decides later where the pieces go, often adopting a Hedgehog set-up.",
+    "ideas": [
+      "Black often plays ...Qc7, ...b5, ...Bb7 and keeps the d-pawn on d6 or d7.",
+      "White can gain space with c4 (Maroczy) and squeeze.",
+      "Black's counterplay comes from ...b5 and ...d5 breaks."
+    ]
+  },
+  {
+    "id": "scheveningen",
+    "name": "Scheveningen Variation",
+    "family": "Sicilian Defence",
+    "eco": "B80",
+    "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 e6 {A compact 'small centre': pawns on d6 and e6 control the key squares.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "g4 {The Keres Attack: an immediate pawn storm.} h6 h4 Nc6 Rg1 h5 gxh5 Nxh5 Bg5 Nf6", "weight": 2 },
+      { "moves": "Be2 Be7 O-O O-O f4 Nc6 Be3 a6 a4 Qc7 Kh1 Re8 Bf3 Rb8", "weight": 2 },
+      { "moves": "Be3 a6 f3 b5 g4 h6 Qd2 Nbd7 O-O-O Bb7", "weight": 1 }
+    ],
+    "summary": "The Scheveningen sets up a small but solid centre with ...d6 and ...e6. It is flexible and resilient, but White can attack with the sharp Keres Attack (6.g4).",
+    "ideas": [
+      "Black's breaks are ...d5 and ...e5, and queenside play with ...a6, ...b5.",
+      "White's main attacking ideas are g4–g5 and f4–f5.",
+      "Many lines transpose to the Najdorf or Taimanov."
+    ]
+  },
+  {
+    "id": "rossolimo",
+    "name": "Rossolimo Variation",
+    "family": "Sicilian Defence",
+    "eco": "B31",
+    "moves": "e4 c5 Nf3 Nc6 Bb5 {Avoids the Open Sicilian and prepares to give Black doubled pawns.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "g6 Bxc6 dxc6 {Black recaptures towards the centre and opens the d-file.} d3 Bg7 h3 Nf6 Nc3 O-O Be3 b6 Qd2 e5", "weight": 2 },
+      { "moves": "e6 O-O Nge7 Re1 a6 Bf1 d5 exd5 Nxd5 d4", "weight": 1 }
+    ],
+    "summary": "The Rossolimo is a positional anti-Sicilian. White develops the bishop to b5 and often trades it for the c6-knight to damage Black's structure.",
+    "ideas": [
+      "White aims for a solid centre with d3 or c3 and d4, and plays against doubled c-pawns.",
+      "Black gets the bishop pair and should open the position.",
+      "It avoids the huge theory of the Open Sicilian."
+    ]
+  },
+  {
+    "id": "alapin",
+    "name": "Alapin Variation",
+    "family": "Sicilian Defence",
+    "eco": "B22",
+    "moves": "e4 c5 c3 {Prepares d4 so that White can recapture with a pawn and keep a full centre.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Nf6 {Attacks e4 before White can play d4.} e5 Nd5 d4 cxd4 Nf3 Nc6 Bc4 Nb6 Bb3 d5 exd6 Qxd6 O-O Be6", "weight": 2 },
+      { "moves": "d5 {Hits e4 at once.} exd5 Qxd5 d4 Nf6 Nf3 Bg4 Be2 e6 O-O Nc6 Be3 cxd4 cxd4 Be7 Nc3 Qd6", "weight": 2 },
+      { "moves": "e6 d4 d5 exd5 exd5 Nf3 Nc6 Bb5 Bd6", "weight": 1 }
+    ],
+    "summary": "The Alapin (2.c3) is the most respected anti-Sicilian. White prepares d4 and often gets an isolated queen's pawn position with active pieces.",
+    "ideas": [
+      "Black's main replies strike at e4 straight away with ...Nf6 or ...d5.",
+      "IQP positions are common: White attacks; Black blockades d5 and targets the pawn.",
+      "Avoids the sharp theory of the Open Sicilian."
+    ]
+  },
+  {
+    "id": "smith-morra",
+    "name": "Smith-Morra Gambit",
+    "family": "Sicilian Defence",
+    "eco": "B21",
+    "gambit": true,
+    "moves": "e4 c5 d4 cxd4 c3 {Offers a pawn for rapid development and open files.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "dxc3 Nxc3 Nc6 Nf3 d6 Bc4 e6 O-O Nf6 Qe2 Be7 Rd1 e5 {Black blocks the d-file and the c4-bishop's support.} h3 O-O Be3", "weight": 3 },
+      { "moves": "dxc3 Nxc3 Nc6 Nf3 e6 Bc4 a6 O-O Nge7 {Plans ...Ng6 and avoids e5 tricks.} Bg5 h6 Be3", "weight": 1 },
+      { "moves": "Nf6 {Declines the gambit by attacking e4.} e5 Nd5 cxd4 d6 Nf3 Nc6 Bc4 Nb6 Bb5", "weight": 1 }
+    ],
+    "summary": "The Smith-Morra is a popular club gambit. White gives a pawn to get fast development, open c- and d-files and attacking chances against an uncastled king.",
+    "ideas": [
+      "White develops with Nc3, Nf3, Bc4, O-O, Qe2 and Rd1, aiming at d6 and f7.",
+      "Black should develop calmly, watch for Nd5 and e5 tricks, and castle.",
+      "If Black survives the initiative, the extra pawn should tell in the endgame."
+    ]
+  },
+  {
+    "id": "grand-prix",
+    "name": "Grand Prix Attack",
+    "family": "Sicilian Defence",
+    "eco": "B23",
+    "moves": "e4 c5 Nc3 Nc6 f4 {Aims for a quick kingside attack with Nf3, Bc4 or Bb5, O-O and f5.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "g6 Nf3 Bg7 Bc4 e6 {Blunts the bishop on c4.} O-O Nge7 d3 O-O Qe1 d5 Bb3", "weight": 2 },
+      { "moves": "g6 Nf3 Bg7 Bb5 Nd4 {Challenges the b5-bishop.} O-O Nxb5 Nxb5 d6", "weight": 1 },
+      { "moves": "d6 Nf3 g6 Bc4 Bg7 O-O e6 d3 Nge7", "weight": 1 }
+    ],
+    "summary": "The Grand Prix Attack is a direct attacking system against the Sicilian. White plays f4 early and aims for a kingside assault, often with Qe1–h4 and f5.",
+    "ideas": [
+      "White's attack: f4–f5, Qe1–h4, Bh6 and rooks on the f-file.",
+      "Black should strike in the centre with ...d5 or ...e6, and trade White's attacking bishops.",
+      "Black's queenside play (...b5, ...Rb8) is often too slow if the centre stays closed."
+    ]
+  },
+  {
+    "id": "closed-sicilian",
+    "name": "Closed Sicilian",
+    "family": "Sicilian Defence",
+    "eco": "B25",
+    "moves": "e4 c5 Nc3 Nc6 g3 {Keeps the centre closed and fianchettoes.}",
+    "popularity": 2,
+    "lines": [
+      "g6 Bg2 Bg7 d3 d6 Be3 e6 Qd2 Rb8 Nge2 Nd4 O-O b5"
+    ],
+    "summary": "The Closed Sicilian was Spassky's favourite. White avoids d4, fianchettoes and attacks slowly on the kingside with f4 and f5.",
+    "ideas": [
+      "White: g3, Bg2, d3, Be3, Qd2, then f4–f5 or h4–h5.",
+      "Black: queenside expansion with ...Rb8 and ...b5, or a central ...e5.",
+      "Few forcing lines: understanding plans matters more than memory."
+    ]
+  }
+]

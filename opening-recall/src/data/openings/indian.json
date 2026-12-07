@@ -1,0 +1,364 @@
+[
+  {
+    "id": "kings-indian",
+    "name": "King's Indian Defence",
+    "family": "King's Indian Defence",
+    "eco": "E60",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 {Black lets White build a big centre, planning to strike at it with ...e5 or ...c5.}",
+    "popularity": 7,
+    "summary": "The King's Indian is a fighting hypermodern defence. Black allows White a broad centre, then counterattacks, often with a kingside pawn storm.",
+    "ideas": [
+      "After ...e5 and d5, Black attacks on the kingside with ...Nh5 or ...Ne8, ...f5–f4 and ...g5.",
+      "White attacks on the queenside with c5 and b4.",
+      "The g7-bishop may look blocked, but it springs to life when the centre opens."
+    ]
+  },
+  {
+    "id": "kid-classical",
+    "name": "Classical Variation",
+    "family": "King's Indian Defence",
+    "eco": "E92",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 {The thematic central strike.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "O-O Nc6 {Increases pressure on d4.} d5 Ne7 {The Mar del Plata: the knight heads to the kingside.} Ne1 Nd7 Nd3 f5 Bd2 Nf6 f3 f4 {Gains space for the kingside attack.} c5 g5", "weight": 3 },
+      { "moves": "O-O Nc6 d5 Ne7 b4 {The Bayonet Attack: fast queenside expansion.} Nh5 Re1 f5 Ng5 Nf6 f3 Kh8", "weight": 2 },
+      { "moves": "d5 {The Petrosian System: closes the centre at once.} a5 Bg5 h6 Bh4 Na6 Nd2 Qe8", "weight": 1 },
+      { "moves": "Be3 {The Gligoric System.} Ng4 Bg5 f6 Bh4 Nc6 d5 Ne7", "weight": 1 }
+    ],
+    "summary": "The Classical King's Indian is the main battleground. After O-O Nc6 d5 Ne7 the famous Mar del Plata race begins: Black attacks the king, White breaks through on the queenside.",
+    "ideas": [
+      "Black: ...Ne8 or ...Nd7, ...f5, ...f4, ...g5–g4 to open lines against White's king.",
+      "White: c5, Nb5 or Rc1, and pressure down the c-file.",
+      "Timing matters more than anything: count moves in the race."
+    ]
+  },
+  {
+    "id": "kid-saemisch",
+    "name": "Sämisch Variation",
+    "family": "King's Indian Defence",
+    "eco": "E80",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3 {Supports e4 and prepares Be3, Qd2 and a kingside attack.} O-O Be3",
+    "popularity": 3,
+    "lines": [
+      { "moves": "e5 d5 Nh5 Qd2 f5 O-O-O Nd7 Bd3 Ndf6", "weight": 2 },
+      { "moves": "c5 {The Sämisch Gambit: Black offers a pawn to open lines.} dxc5 dxc5 Qxd8 Rxd8 Bxc5 Nc6", "weight": 1 }
+    ],
+    "summary": "The Sämisch builds a rock-solid centre with f3. White often castles queenside and storms the kingside with g4 and h4.",
+    "ideas": [
+      "White's f3 blunts ...Ng4 and ...f5 ideas and supports a g4–h4 storm.",
+      "Black's best counters are ...c5 or ...e5 followed by ...f5, or the ...c5 gambit.",
+      "Opposite-side castling leads to sharp races."
+    ]
+  },
+  {
+    "id": "kid-four-pawns",
+    "side": "w",
+    "name": "Four Pawns Attack",
+    "family": "King's Indian Defence",
+    "eco": "E76",
+    "moves": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4 {A massive centre, aiming for e5.} O-O Nf3 c5 {Strikes at once before White consolidates.} d5 e6",
+    "popularity": 2,
+    "lines": [
+      "Be2 exd5 cxd5 Bg4 O-O Nbd7 h3 Bxf3 Bxf3"
+    ],
+    "summary": "The Four Pawns Attack is White's most aggressive line. Black must strike at the centre immediately with ...c5 and ...e6.",
+    "ideas": [
+      "White dreams of e5, opening lines against Black's king.",
+      "Black uses the e-file and the long diagonal to undermine the centre.",
+      "Positions often resemble the Benoni."
+    ]
+  },
+  {
+    "id": "kid-fianchetto",
+    "name": "Fianchetto Variation",
+    "family": "King's Indian Defence",
+    "eco": "E62",
+    "moves": "d4 Nf6 c4 g6 Nf3 Bg7 g3 {White mirrors Black's fianchetto for a safe, positional game.} O-O Bg2 d6 O-O",
+    "popularity": 3,
+    "lines": [
+      "Nbd7 Nc3 e5 e4 c6 h3 Qb6",
+      "Nc6 Nc3 a6 {The Panno: prepares ...Rb8 and ...b5.} d5 Na5 Nd2 c5 Qc2 Rb8 b3 b5"
+    ],
+    "summary": "The Fianchetto Variation is a positional approach. White keeps the king safe behind the g2-bishop and plays for small, lasting advantages.",
+    "ideas": [
+      "The g2-bishop neutralises Black's long-diagonal play.",
+      "Black often plays ...e5 with ...c6 and ...Qb6, or the Panno set-up with ...a6 and ...b5.",
+      "Kingside attacks are rare; the fight is in the centre and queenside."
+    ]
+  },
+  {
+    "id": "grunfeld",
+    "name": "Grünfeld Defence",
+    "family": "Grünfeld Defence",
+    "eco": "D80",
+    "moves": "d4 Nf6 c4 g6 Nc3 d5 {Challenges the centre immediately, unlike the King's Indian.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Nf3 Bg7 Qb3 {The Russian System: pressure on d5.} dxc4 Qxc4 O-O e4 Bg4 {The Smyslov line.} Be3 Nfd7 Qb3 Nb6 Rd1 Nc6 d5 Ne5", "weight": 2 },
+      { "moves": "Bf4 Bg7 e3 c5 {Black sacrifices nothing: the c5-pawn is regained.} dxc5 Qa5 Rc1 dxc4 Bxc4 O-O Nf3 Qxc5 Bb3 Nc6", "weight": 1 }
+    ],
+    "summary": "The Grünfeld is a dynamic hypermodern defence. Black lets White build a big centre and then attacks it with pieces and the c-pawn. It was a favourite of Fischer and Kasparov.",
+    "ideas": [
+      "Black's g7-bishop and the ...c5 break hammer d4.",
+      "White's big centre can be a strength (supporting d5) or a target.",
+      "The Exchange Variation is the critical test."
+    ]
+  },
+  {
+    "id": "grunfeld-exchange",
+    "side": "w",
+    "name": "Exchange Variation",
+    "family": "Grünfeld Defence",
+    "eco": "D85",
+    "moves": "d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 {White takes the full centre with tempo.} Nxc3 bxc3 Bg7",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Nf3 {The Modern Exchange.} c5 Rb1 {Removes the rook from the long diagonal and eyes b7.} O-O Be2 cxd4 cxd4 Qa5+ Bd2 Qxa2 O-O {White gives a pawn for central dominance and activity.} Bg4 Bg5 h6 Be3", "weight": 2 },
+      { "moves": "Bc4 {The Classical Exchange.} c5 Ne2 Nc6 Be3 O-O O-O Bg4 f3 Na5 Bd3 cxd4 cxd4 Be6", "weight": 2 }
+    ],
+    "summary": "In the Exchange Grünfeld White gets a massive pawn centre. Black's whole game is about attacking it with ...c5, ...Nc6, ...Bg4 and the g7-bishop.",
+    "ideas": [
+      "White plays to support the centre and push d5 at the right time.",
+      "Black trades pieces and pressures d4; endgames often favour Black's queenside majority.",
+      "The Rb1 pawn sacrifice is a key modern idea."
+    ]
+  },
+  {
+    "id": "nimzo-indian",
+    "name": "Nimzo-Indian Defence",
+    "family": "Nimzo-Indian Defence",
+    "eco": "E20",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 {Pins the knight to stop e4. Black is willing to give up the bishop pair to double White's pawns.}",
+    "popularity": 8,
+    "lines": [
+      { "moves": "Nf3 {The Kasparov Variation.} c5 g3 cxd4 Nxd4 O-O Bg2 d5 cxd5 Nxd5 Qb3 Qa5 Bd2 Nc6 Nxc6 bxc6", "weight": 1 },
+      { "moves": "Bg5 {The Leningrad Variation.} h6 Bh4 c5 d5 d6 e3 Bxc3+ bxc3 e5", "weight": 1 },
+      { "moves": "a3 {The Sämisch: forces the trade on c3.} Bxc3+ bxc3 c5 e3 Nc6 Bd3 O-O Ne2 b6 e4 Ne8 {Capablanca's idea: avoid the pin, prepare ...f5.}", "weight": 1 }
+    ],
+    "summary": "The Nimzo-Indian is one of Black's most respected defences. The pin on c3 fights for e4, and Black often gives up the bishop pair to damage White's structure.",
+    "ideas": [
+      "Black controls e4 with ...Bb4, ...Ne4 or ...b6 and ...Bb7.",
+      "White tries to use the bishop pair and open the position.",
+      "Doubled c-pawns for White become targets after ...c5, ...b6 and ...Ba6."
+    ]
+  },
+  {
+    "id": "nimzo-rubinstein",
+    "name": "Rubinstein Variation",
+    "family": "Nimzo-Indian Defence",
+    "eco": "E40",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 e3 {Solid development, ready to recapture on c3 with a piece or pawn.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "O-O Bd3 d5 Nf3 c5 O-O Nc6 a3 Bxc3 bxc3 dxc4 Bxc4 Qc7 {The main line: Black eyes e5.}", "weight": 2 },
+      { "moves": "b6 {Fights for e4 with the bishop.} Ne2 Ba6 a3 Be7 Nf4 d5 cxd5 Bxf1 Kxf1 exd5", "weight": 1 },
+      { "moves": "c5 Bd3 Nc6 Nf3 Bxc3+ bxc3 d6 e4 e5", "weight": 1 }
+    ],
+    "summary": "The Rubinstein (4.e3) is White's most classical and flexible answer. White develops calmly and decides later how to deal with the pin.",
+    "ideas": [
+      "White aims for a strong centre and the bishop pair after a3.",
+      "Black often plays ...c5, ...d5 and ...Nc6, reaching isolated-pawn or hanging-pawn structures.",
+      "The ...b6 and ...Ba6 plan targets c4."
+    ]
+  },
+  {
+    "id": "nimzo-classical",
+    "name": "Classical Variation",
+    "family": "Nimzo-Indian Defence",
+    "eco": "E32",
+    "moves": "d4 Nf6 c4 e6 Nc3 Bb4 Qc2 {Avoids doubled pawns by being ready to recapture with the queen.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "O-O a3 Bxc3+ Qxc3 b6 Bg5 Bb7 f3 h6 Bh4 d5 e3 Nbd7 cxd5 Nxd5 Bxd8 Nxc3 Bh4 Nd5", "weight": 2 },
+      { "moves": "d5 cxd5 exd5 Bg5 h6 Bh4 c5 dxc5 g5 Bg3 Ne4", "weight": 1 },
+      { "moves": "c5 dxc5 O-O a3 Bxc5 Nf3 b6 Bf4", "weight": 1 }
+    ],
+    "summary": "The Classical (4.Qc2) keeps White's structure intact. White gets the bishop pair; Black gets a lead in development.",
+    "ideas": [
+      "White aims to use the two bishops in an open position.",
+      "Black hits back quickly with ...c5, ...d5 or ...b6 before White consolidates.",
+      "Watch for queen-trap tactics with ...Ne4 and ...Nxc3."
+    ]
+  },
+  {
+    "id": "queens-indian",
+    "name": "Queen's Indian Defence",
+    "family": "Queen's Indian Defence",
+    "eco": "E12",
+    "moves": "d4 Nf6 c4 e6 Nf3 b6 {Fianchettoes the queen's bishop to fight for e4.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "g3 Ba6 {Attacks c4, provoking a slight weakness.} b3 Bb4+ Bd2 Be7 Bg2 c6 Bc3 d5 Ne5 Nfd7 Nxd7 Nxd7 Nd2 O-O O-O", "weight": 2 },
+      { "moves": "g3 Bb7 Bg2 Be7 O-O O-O Nc3 Ne4 Qc2 Nxc3 Qxc3", "weight": 1 },
+      { "moves": "a3 {The Petrosian: prevents ...Bb4.} Bb7 Nc3 d5 cxd5 Nxd5 Qc2 Nxc3 bxc3 Be7 e4 O-O Bd3 c5", "weight": 2 }
+    ],
+    "summary": "The Queen's Indian is a solid, positional defence. Black fights for the light squares, especially e4, with the b7-bishop.",
+    "ideas": [
+      "Black controls e4 with ...Bb7, ...Ne4 and sometimes ...f5.",
+      "White often fianchettoes too, leading to a battle on the long diagonal.",
+      "The Petrosian (4.a3) prevents ...Bb4 and aims for a big centre."
+    ]
+  },
+  {
+    "id": "bogo-indian",
+    "name": "Bogo-Indian Defence",
+    "family": "Bogo-Indian Defence",
+    "eco": "E11",
+    "moves": "d4 Nf6 c4 e6 Nf3 Bb4+ {A check that disrupts White's development.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Bd2 Qe7 {Keeps the bishop on b4 and supports ...e5.} g3 Nc6 Bg2 Bxd2+ Nbxd2 d6 O-O O-O e4 e5 d5 Nb8", "weight": 2 },
+      { "moves": "Bd2 Bxd2+ Qxd2 d5 g3 O-O Bg2 Nbd7 O-O", "weight": 1 },
+      { "moves": "Nbd2 b6 a3 Bxd2+ Qxd2 Bb7 e3 O-O Be2 d6 O-O", "weight": 1 }
+    ],
+    "summary": "The Bogo-Indian is a solid relative of the Nimzo-Indian. Black checks on b4 and often trades the bishop for an easy, compact position.",
+    "ideas": [
+      "Black often trades dark-squared bishops and plays ...d6 and ...e5.",
+      "White gets slightly more space and a pleasant position.",
+      "A reliable, low-theory choice."
+    ]
+  },
+  {
+    "id": "benoni",
+    "name": "Modern Benoni",
+    "family": "Benoni Defence",
+    "eco": "A60",
+    "moves": "d4 Nf6 c4 c5 {Challenges d4 from the side.} d5 e6 {Undermines d5.} Nc3 exd5 cxd5 d6 {The Benoni structure: Black has a queenside majority, White a central majority.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "e4 g6 Nf3 Bg7 Be2 O-O O-O Re8 Nd2 Na6 f3 Nc7 a4", "weight": 2 },
+      { "moves": "e4 g6 f4 {The Taimanov Attack: very aggressive.} Bg7 Bb5+ Nfd7 a4 O-O Nf3 Na6 O-O Nb4", "weight": 1 },
+      { "moves": "Nf3 g6 g3 Bg7 Bg2 O-O O-O Na6 Nd2 Nc7 a4", "weight": 1 }
+    ],
+    "summary": "The Modern Benoni creates an imbalanced structure: Black has a queenside pawn majority, White a central one. It leads to sharp, double-edged play.",
+    "ideas": [
+      "Black's plans: ...a6 and ...b5 on the queenside, the g7-bishop on the long diagonal, ...Re8 against e4.",
+      "White's plan: the e4–e5 break, often prepared with f4.",
+      "Black's d6-pawn can become weak if the pieces are passive."
+    ]
+  },
+  {
+    "id": "benko-gambit",
+    "name": "Benko Gambit",
+    "family": "Benoni Defence",
+    "eco": "A57",
+    "gambit": true,
+    "moves": "d4 Nf6 c4 c5 d5 b5 {Sacrifices a pawn to open the a- and b-files.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "cxb5 a6 bxa6 Bxa6 Nc3 d6 e4 Bxf1 {Trades the bishops so that White cannot castle.} Kxf1 g6 g3 Bg7 Kg2 O-O Nf3 Nbd7", "weight": 2 },
+      { "moves": "cxb5 a6 bxa6 g6 Nc3 Bxa6 Nf3 d6 g3 Bg7 Bg2 O-O O-O Nbd7", "weight": 2 },
+      { "moves": "cxb5 a6 b6 {Returns the pawn to blunt Black's queenside pressure.} d6 Nc3 Nbd7", "weight": 1 }
+    ],
+    "summary": "The Benko is a positional gambit: Black gives a pawn for long-term pressure along the a- and b-files. The compensation often lasts into the endgame.",
+    "ideas": [
+      "Black's rooks go to a8 and b8; the g7-bishop rakes the long diagonal.",
+      "White tries to consolidate the extra pawn and push it in the endgame.",
+      "Black's queen often goes to a5 or b6 to add pressure."
+    ]
+  },
+  {
+    "id": "budapest-gambit",
+    "name": "Budapest Gambit",
+    "family": "Budapest Gambit",
+    "eco": "A52",
+    "gambit": true,
+    "moves": "d4 Nf6 c4 e5 {Offers the e-pawn, aiming to regain it on e5.} dxe5 Ng4",
+    "popularity": 2,
+    "lines": [
+      { "moves": "Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7 e3 Ngxe5 Nxe5 Nxe5 Be2 O-O O-O", "weight": 2 },
+      { "moves": "Nf3 Bc5 e3 Nc6 Be2 Ngxe5 Nxe5 Nxe5 O-O O-O", "weight": 1 }
+    ],
+    "summary": "The Budapest Gambit is a tricky surprise weapon. Black usually regains the e5-pawn and gets active piece play.",
+    "ideas": [
+      "Black's pieces pile on e5: ...Nc6, ...Qe7, ...Bb4+.",
+      "White can try to hold the pawn, but usually returns it for a small edge.",
+      "Many traps exist: know them!"
+    ]
+  },
+  {
+    "id": "dutch",
+    "name": "Dutch Defence",
+    "family": "Dutch Defence",
+    "eco": "A80",
+    "moves": "d4 f5 {Fights for e4 with a pawn, creating an unbalanced, aggressive game.}",
+    "popularity": 4,
+    "summary": "The Dutch fights for e4 with the f-pawn. It is ambitious and unbalancing, but slightly weakens Black's king.",
+    "ideas": [
+      "Black's main systems are the Leningrad (...g6), the Stonewall (...d5, ...e6, ...c6) and the Classical (...e6, ...d6).",
+      "Black often plays for a kingside attack with ...Qe8–h5.",
+      "White's thematic ideas are e4 breaks and gambits like the Staunton."
+    ]
+  },
+  {
+    "id": "dutch-leningrad",
+    "name": "Leningrad Variation",
+    "family": "Dutch Defence",
+    "eco": "A87",
+    "moves": "d4 f5 c4 Nf6 g3 g6 {The fianchetto combines the Dutch with King's Indian ideas.} Bg2 Bg7 Nf3 O-O O-O d6",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Nc3 Qe8 {Prepares ...e5 and eyes the kingside.} d5 Na6 Rb1 c5", "weight": 2 },
+      { "moves": "Nc3 c6 d5 e5 dxe6 Bxe6 Qd3", "weight": 1 }
+    ],
+    "summary": "The Leningrad Dutch mixes the Dutch with a King's Indian bishop on g7. Black aims for ...e5 and kingside play.",
+    "ideas": [
+      "Black's key break is ...e5, supported by ...Qe8 and ...Nc6 or ...Na6.",
+      "White plays d5 to clamp down and expands on the queenside.",
+      "The g7-bishop is Black's pride: keep the long diagonal open."
+    ]
+  },
+  {
+    "id": "dutch-stonewall",
+    "name": "Stonewall Variation",
+    "family": "Dutch Defence",
+    "eco": "A90",
+    "moves": "d4 f5 c4 Nf6 g3 e6 Bg2 d5 {The Stonewall: pawns on c6, d5, e6 and f5 clamp e4.} Nf3 c6 O-O Bd6",
+    "popularity": 3,
+    "lines": [
+      { "moves": "b3 {Prepares Ba3 to trade Black's good bishop.} Qe7 Ne5 O-O Bb2 b6 Nd2 Bb7", "weight": 2 },
+      { "moves": "Bf4 Bxf4 gxf4 O-O e3", "weight": 1 }
+    ],
+    "summary": "The Stonewall is a solid structure that locks down e4. Black's plan is a kingside attack, while White tries to exploit the hole on e5.",
+    "ideas": [
+      "Black plays ...Ne4, ...Qe7 or ...Qe8–h5 and attacks on the kingside.",
+      "White plays b3 and Ba3 to trade Black's good dark-squared bishop, and puts a knight on e5.",
+      "Black's light-squared bishop is a problem; ...b6 and ...Bb7 or ...Bd7–e8–h5 help."
+    ]
+  },
+  {
+    "id": "dutch-classical",
+    "name": "Classical Variation",
+    "family": "Dutch Defence",
+    "eco": "A96",
+    "moves": "d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d6 {The flexible Classical set-up: ...e5 is the target.}",
+    "popularity": 2,
+    "lines": [
+      "Nc3 Qe8 {The Ilyin-Zhenevsky plan: ...Qh5 or ...e5.} Re1 Qg6 e4 fxe4 Nxe4"
+    ],
+    "summary": "The Classical Dutch keeps ...d6 and ...e5 options. Black's queen often goes to e8 and then h5 or g6.",
+    "ideas": [
+      "Black aims for ...e5 and kingside play with the queen.",
+      "White prepares e4 to open the centre."
+    ]
+  },
+  {
+    "id": "staunton-gambit",
+    "name": "Staunton Gambit",
+    "family": "Dutch Defence",
+    "eco": "A82",
+    "gambit": true,
+    "moves": "d4 f5 e4 {Strikes at once at the weakened f5-pawn.} fxe4 Nc3 Nf6 Bg5",
+    "popularity": 1,
+    "lines": [
+      "Nc6 d5 Ne5 Qd4 Nf7 Bxf6 exf6 Nxe4",
+      "e6 Nxe4 Be7 Bxf6 Bxf6 Nf3 O-O Bd3"
+    ],
+    "summary": "The Staunton Gambit punishes the Dutch's weakened kingside. White gives a pawn for quick development and pressure on e4.",
+    "ideas": [
+      "White regains e4 or gets attacking chances against the weakened king.",
+      "Black should develop and return the pawn sensibly."
+    ]
+  }
+]

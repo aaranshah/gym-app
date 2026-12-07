@@ -1,0 +1,260 @@
+[
+  {
+    "id": "caro-two-knights",
+    "name": "Two Knights Variation",
+    "family": "Caro-Kann Defence",
+    "eco": "B11",
+    "moves": "e4 c6 Nc3 d5 Nf3 {Develops both knights before deciding on d4.}",
+    "popularity": 3,
+    "lines": [
+      {
+        "moves": "Bg4 {Pins the knight; Black happily gives the bishop for it.} h3 Bxf3 Qxf3 e6 d4 Nf6 Bd3 dxe4 Nxe4 Nxe4 Qxe4 Nd7 c3",
+        "weight": 3
+      },
+      {
+        "moves": "dxe4 Nxe4 Nf6 Nxf6+ exf6 d4 Bd6 Bd3 O-O O-O",
+        "weight": 1
+      }
+    ],
+    "summary": "White delays d4 and develops both knights, hoping for quick play with Qf3 or Qe2 after ...Bg4 is traded on f3.",
+    "ideas": [
+      "After ...Bg4 and ...Bxf3, White keeps the bishop pair and a flexible centre.",
+      "Black aims for a solid ...e6 and ...Nf6 setup and the usual Caro-Kann endgames."
+    ]
+  },
+  {
+    "id": "jobava-london",
+    "name": "Jobava London",
+    "family": "London System",
+    "eco": "D00",
+    "moves": "d4 d5 Nc3 {The knight goes to c3 before the bishop, aiming for Nb5.} Nf6 Bf4",
+    "popularity": 3,
+    "lines": [
+      {
+        "moves": "e6 e3 Bd6 Bg3 O-O Bd3 c5 Nf3 Nc6 a3",
+        "weight": 2
+      },
+      {
+        "moves": "c5 e3 cxd4 exd4 a6 Nf3 Nc6 Bd3 Bg4 O-O",
+        "weight": 2
+      },
+      {
+        "moves": "Bf5 f3 {Prepares g4 to chase the bishop.} e6 g4 Bg6 h4",
+        "weight": 1
+      }
+    ],
+    "summary": "An aggressive cousin of the London: Nc3 and Bf4 come first, with ideas of Nb5 against c7 and a kingside pawn storm.",
+    "ideas": [
+      "Nb5 can hit c7 and win the bishop pair with Nxd6.",
+      "White often castles long and pushes the g- and h-pawns."
+    ]
+  },
+  {
+    "id": "englund-gambit",
+    "name": "Englund Gambit",
+    "family": "Englund Gambit",
+    "eco": "A40",
+    "gambit": true,
+    "tags": [
+      "sharp"
+    ],
+    "moves": "d4 e5 {A dubious gambit that sets traps.}",
+    "popularity": 1,
+    "side": "b",
+    "lines": [
+      {
+        "moves": "dxe5 Nc6 Nf3 Qe7 Qd5 {Defends e5 and stops ...Qb4+ tricks.} f6 exf6 Nxf6 Qb3 d5 Nc3 Be6",
+        "weight": 2
+      },
+      {
+        "moves": "dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Nc3 {The safe answer: develop and keep c3 covered.} Bb4 Rb1 Qa3",
+        "weight": 1
+      }
+    ],
+    "summary": "Black gambits the e-pawn at once and hopes White walks into ...Qb4+ tricks. Against careful play it is simply a pawn down.",
+    "ideas": [
+      "Black's queen comes to e7 and b4 to attack b2 and e5.",
+      "White should defend calmly and return nothing for free."
+    ]
+  },
+  {
+    "id": "englund-trap",
+    "name": "Englund Trap",
+    "family": "Englund Gambit",
+    "eco": "A40",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Bc3 {Natural, but it walks into a mating net.}",
+    "popularity": 1,
+    "lines": [
+      "Bb4 {Pins and attacks the bishop on c3.} Qd2 Bxc3 Qxc3 Qc1# {Mate: the queen on c1 is untouchable.}"
+    ],
+    "summary": "The trap that keeps the Englund alive at club level: after 6.Bc3? Black mates on c1.",
+    "ideas": [
+      "White must play 6.Nc3, not 6.Bc3.",
+      "The b2-pawn grab opens the c1 square to the queen."
+    ]
+  },
+  {
+    "id": "elephant-trap",
+    "name": "Elephant Trap",
+    "family": "Queen's Gambit Declined",
+    "eco": "D51",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5 {Grabs a pawn, it seems: the f6-knight looks pinned.}",
+    "popularity": 2,
+    "lines": [
+      "Nxd5 {The pin is fake: Black gives the queen.} Bxd8 Bb4+ {The check wins the queen back with interest.} Qd2 Bxd2+ Kxd2 Kxd8"
+    ],
+    "summary": "In the QGD, White's Nxd5 looks like it wins a pawn against a pinned knight. Black breaks the pin with a queen sacrifice and ends a piece up.",
+    "ideas": [
+      "...Nbd7 sets the trap: the queen sacrifice works because of ...Bb4+.",
+      "White should simply develop with e3 instead of grabbing d5."
+    ]
+  },
+  {
+    "id": "noahs-ark-trap",
+    "name": "Noah's Ark Trap",
+    "family": "Ruy Lopez",
+    "eco": "C77",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4 Qxd4 {Recaptures the pawn, but the queen is now a target.}",
+    "popularity": 2,
+    "lines": [
+      "c5 {Kicks the queen.} Qd5 Be6 Qc6+ Bd7 Qd5 c4 {The bishop on b3 is trapped by its own pawns.}"
+    ],
+    "summary": "An old trap in the Ruy Lopez: White wins back a pawn with the queen and loses the b3-bishop to ...c5 and ...c4.",
+    "ideas": [
+      "The pawns on a6, b5 and c4 build an 'ark' around the bishop.",
+      "White should play 8.Bd5 or avoid the d4 grab altogether."
+    ]
+  },
+  {
+    "id": "legal-trap",
+    "name": "Légal Trap",
+    "family": "Philidor Defence",
+    "eco": "C41",
+    "tags": [
+      "trap"
+    ],
+    "side": "w",
+    "moves": "e4 e5 Nf3 d6 Bc4 Bg4 Nc3 g6 Nxe5 Bxd1 {Takes the queen, as White hoped.}",
+    "popularity": 2,
+    "lines": [
+      "Bxf7+ Ke7 Nd5# {Légal's Mate: three minor pieces mate the king.}"
+    ],
+    "summary": "White apparently blunders the queen with Nxe5, but if Black takes it, Bxf7+ and Nd5 deliver mate.",
+    "ideas": [
+      "The pin on the f3-knight is an illusion because the queen is not needed.",
+      "Black should play 5...dxe5 and accept being a pawn down instead."
+    ]
+  },
+  {
+    "id": "siberian-trap",
+    "name": "Siberian Trap",
+    "family": "Sicilian Defence",
+    "eco": "B21",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 e6 Bc4 Qc7 O-O Nf6 Qe2 Ng4 h3 {Kicks the knight, but it overlooks a mate.}",
+    "popularity": 2,
+    "lines": [
+      "Nd4 {Hits the queen and frees the queen's path to h2.} Nxd4 Qh2# {Mate on h2.}"
+    ],
+    "summary": "A trap against the Smith-Morra Gambit: after ...Ng4 the natural h3 loses to ...Nd4 and ...Qh2 mate.",
+    "ideas": [
+      "Black's queen on c7 eyes h2 once the f3-knight is lured away.",
+      "White should play h3 only after removing the threat, for example with Rd1 first."
+    ]
+  },
+  {
+    "id": "kieninger-trap",
+    "name": "Kieninger Trap",
+    "family": "Budapest Gambit",
+    "eco": "A52",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "d4 Nf6 c4 e5 dxe5 Ng4 Nf3 Nc6 Bf4 Bb4+ Nbd2 Qe7 a3 Ngxe5 axb4 {Takes the bishop: but the e2-pawn is pinned.}",
+    "popularity": 2,
+    "lines": [
+      "Nd3# {Smothered on the e-file: e2 cannot take because the queen pins it.}"
+    ],
+    "summary": "The Budapest's famous trap: White grabs the b4-bishop and is mated by ...Nd3, because the e2-pawn is pinned to the king.",
+    "ideas": [
+      "The queen on e7 pins the e2-pawn, so d3 is a safe square for the knight.",
+      "White should play 8.e3 instead of taking the bishop."
+    ]
+  },
+  {
+    "id": "blackburne-shilling-trap",
+    "name": "Blackburne Shilling Trap",
+    "family": "Italian Game",
+    "eco": "C50",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "e4 e5 Nf3 Nc6 Bc4 Nd4 {A dubious move that sets a trap.} Nxe5 {Grabs the pawn and walks into it.}",
+    "popularity": 1,
+    "lines": [
+      "Qg5 {Hits the knight and g2 at once.} Nxf7 Qxg2 Rf1 Qxe4+ Be2 Nf3# {Smothered mate.}"
+    ],
+    "summary": "3...Nd4 is objectively weak, but if White greedily takes on e5, Black's queen crashes through to a smothered mate.",
+    "ideas": [
+      "Against 3...Nd4 White should play 4.Nxd4 or 4.O-O, not 4.Nxe5.",
+      "Black's play is a gamble: know it to avoid it as White."
+    ]
+  },
+  {
+    "id": "caro-smothered-trap",
+    "name": "Smothered Mate Trap",
+    "family": "Caro-Kann Defence",
+    "eco": "B17",
+    "tags": [
+      "trap"
+    ],
+    "side": "w",
+    "moves": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Qe2 {Sets a trap on d6.} Ngf6 {Natural, and a blunder.}",
+    "popularity": 2,
+    "lines": [
+      "Nd6# {The e7-pawn is pinned by the queen, so it cannot take: mate.}"
+    ],
+    "summary": "In the Karpov Caro-Kann, the quiet 5.Qe2 hides a one-move mate: 5...Ngf6?? 6.Nd6#.",
+    "ideas": [
+      "The queen on e2 pins the e7-pawn to the king.",
+      "Black should play 5...Ndf6 or 5...e6 first."
+    ]
+  },
+  {
+    "id": "lasker-trap",
+    "name": "Lasker Trap",
+    "family": "Albin Countergambit",
+    "eco": "D08",
+    "tags": [
+      "trap"
+    ],
+    "side": "b",
+    "moves": "d4 d5 c4 e5 dxe5 d4 e3 Bb4+ Bd2 dxe3 Bxb4 {Takes the bishop, but this loses.}",
+    "popularity": 2,
+    "lines": [
+      "exf2+ Ke2 fxg1=N+ {Underpromotes to a knight with check.} Ke1 Qh4+ Kd2 Nc6"
+    ],
+    "summary": "The Albin's best-known trap: after 4.e3? and 6.Bxb4?, Black underpromotes on g1 with check and wins.",
+    "ideas": [
+      "Promoting to a knight gives check and keeps the attack.",
+      "White should play 4.Nf3 and leave the d4-pawn alone."
+    ]
+  }
+]

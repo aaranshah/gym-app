@@ -1,0 +1,198 @@
+[
+  {
+    "id": "english",
+    "name": "English Opening",
+    "family": "English Opening",
+    "eco": "A10",
+    "moves": "c4 {Controls d5 from the side, keeping the centre pawns flexible.}",
+    "popularity": 7,
+    "summary": "The English is a flexible flank opening. White fights for d5 with the c-pawn and often fianchettoes the king's bishop, leading to positional, manoeuvring games.",
+    "ideas": [
+      "White's typical set-up: Nc3, g3, Bg2, and either Nf3 or e3 with Nge2.",
+      "Against ...e5 it is a Sicilian with reversed colours and an extra tempo.",
+      "Many lines transpose to 1.d4 openings."
+    ]
+  },
+  {
+    "id": "english-symmetrical",
+    "name": "Symmetrical Variation",
+    "family": "English Opening",
+    "eco": "A30",
+    "moves": "c4 c5 {Black mirrors White.}",
+    "popularity": 4,
+    "lines": [
+      "Nc3 Nc6 g3 g6 Bg2 Bg7 Nf3 e6 O-O Nge7 d3 O-O Bd2 d5",
+      "Nf3 Nf6 Nc3 d5 cxd5 Nxd5 d4 Nxc3 bxc3 g6 e3 Bg7 Bd3 O-O O-O"
+    ],
+    "summary": "In the Symmetrical English both sides fight for d4 and d5 with wing pawns. Play is often slow and strategic.",
+    "ideas": [
+      "Both sides fianchetto; the long diagonals become key.",
+      "Breaks like b4 for White and ...d5 for Black decide the middlegame.",
+      "Small advantages in development or structure matter."
+    ]
+  },
+  {
+    "id": "english-kings",
+    "name": "King's English (Reversed Sicilian)",
+    "family": "English Opening",
+    "eco": "A20",
+    "moves": "c4 e5 {Takes the centre: a reversed Sicilian.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Nc3 Nf6 Nf3 Nc6 g3 d5 {A reversed Dragon with an extra tempo for White.} cxd5 Nxd5 Bg2 Nb6 O-O Be7 d3 O-O a3", "weight": 2 },
+      { "moves": "Nc3 Nf6 Nf3 Nc6 g3 Bb4 Bg2 O-O O-O e4 Ng5 Bxc3 bxc3 Re8 f3 e3", "weight": 1 },
+      { "moves": "Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 e3 Nge7 Nge2 O-O O-O Be6", "weight": 2 },
+      { "moves": "g3 Nf6 Bg2 d5 cxd5 Nxd5 Nc3 Nb6 Nf3 Nc6 O-O Be7", "weight": 1 }
+    ],
+    "summary": "After 1...e5 the English becomes a Sicilian with colours reversed. White's extra tempo makes Sicilian-style plans very effective.",
+    "ideas": [
+      "White uses the c-file and the long diagonal, often with a queenside pawn advance (a3, b4).",
+      "Black takes space with ...e5 and ...d5, or builds a closed centre with ...d6 and ...f5.",
+      "The Four Knights (Nc3, Nf3 against ...Nc6, ...Nf6) is the main line."
+    ]
+  },
+  {
+    "id": "english-anglo-indian",
+    "name": "Anglo-Indian Defence",
+    "family": "English Opening",
+    "eco": "A15",
+    "moves": "c4 Nf6 {Flexible: Black can head for Indian set-ups.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Nc3 e6 e4 {The Mikenas-Carls: grabs the centre.} d5 e5 d4 exf6 dxc3 bxc3 Qxf6 d4 c5 Nf3", "weight": 1 },
+      { "moves": "Nc3 g6 g3 Bg7 Bg2 O-O e4 d6 Nge2 e5 O-O c6", "weight": 2 },
+      { "moves": "g3 e6 Bg2 d5 Nf3 Be7 O-O O-O b3 c5 Bb2", "weight": 1 }
+    ],
+    "summary": "1...Nf6 keeps Black's options open: the game can transpose to the King's Indian, Nimzo-Indian, Grünfeld or Queen's Gambit, or stay in English territory.",
+    "ideas": [
+      "White can play e4 to set up a big centre (the Botvinnik system).",
+      "Black chooses a structure based on White's set-up."
+    ]
+  },
+  {
+    "id": "reti",
+    "name": "Réti Opening",
+    "family": "Réti Opening",
+    "eco": "A04",
+    "moves": "Nf3 {Develops and controls e5 and d4, keeping every pawn move in reserve.}",
+    "popularity": 7,
+    "summary": "The Réti is a hypermodern opening: White develops pieces first and attacks Black's centre from the flanks with c4 and a fianchetto.",
+    "ideas": [
+      "White plays c4, g3, Bg2 and often b3 with Bb2: a double fianchetto.",
+      "The plan is to undermine Black's d5-pawn rather than occupy the centre.",
+      "Many transpositions to the English, Catalan and Queen's Gambit."
+    ]
+  },
+  {
+    "id": "reti-d5",
+    "name": "Réti Gambit",
+    "family": "Réti Opening",
+    "eco": "A09",
+    "moves": "Nf3 d5 c4 {Attacks d5 from the side.}",
+    "popularity": 5,
+    "gambit": false,
+    "lines": [
+      { "moves": "e6 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 Bb2 Nc6 e3 b6 Nc3 Bb7", "weight": 2 },
+      { "moves": "c6 b3 Nf6 g3 Bf5 Bg2 e6 O-O Nbd7 Bb2 h6", "weight": 2 },
+      { "moves": "d4 {Advances past the attack and gains space.} e3 Nc6 exd4 Nxd4 Nxd4 Qxd4 Nc3", "weight": 1 },
+      { "moves": "dxc4 {Accepts the pawn, which White regains easily.} e3 Nf6 Bxc4 e6 O-O c5", "weight": 1 }
+    ],
+    "summary": "With 2.c4 White hits d5 at once. Black can support it (...e6, ...c6), advance (...d4) or take (...dxc4).",
+    "ideas": [
+      "White keeps the central pawns back and targets d5 with c4, Bg2 and sometimes Qb3.",
+      "If Black plays ...d4, White attacks the advanced pawn with e3 or b4.",
+      "Taking on c4 is fine for Black, but White regains it easily."
+    ]
+  },
+  {
+    "id": "kia",
+    "name": "King's Indian Attack",
+    "family": "King's Indian Attack",
+    "eco": "A07",
+    "moves": "Nf3 d5 g3 {A system: White plays Nf3, g3, Bg2, O-O, d3, Nbd2 and e4 against almost anything.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "Nf6 Bg2 c5 O-O Nc6 d3 e6 Nbd2 Be7 e4 O-O Re1 b5 {Black expands on the queenside.} e5 Nd7 Nf1 a5 h4 {White attacks on the kingside.}", "weight": 2 },
+      { "moves": "c6 Bg2 Bg4 O-O Nd7 d3 Ngf6 Nbd2 e5 e4 dxe4 dxe4 Be7", "weight": 1 }
+    ],
+    "summary": "The King's Indian Attack is the King's Indian Defence with colours reversed and an extra tempo. It is a set-up opening loved by Fischer.",
+    "ideas": [
+      "White pushes e4–e5 to cramp Black's kingside and attacks with h4, Nf1–h2–g4 and Bf4.",
+      "Black usually expands on the queenside with ...b5–b4 and ...a5–a4.",
+      "Easy to learn: the same moves work against many set-ups."
+    ]
+  },
+  {
+    "id": "kia-french",
+    "name": "King's Indian Attack vs. French",
+    "family": "King's Indian Attack",
+    "eco": "C00",
+    "moves": "e4 e6 d3 {Avoids the main French lines and steers for a King's Indian Attack.}",
+    "popularity": 2,
+    "side": "w",
+    "lines": [
+      "d5 Nd2 Nf6 Ngf3 c5 g3 Nc6 Bg2 Be7 O-O O-O Re1 b5 e5 Nd7"
+    ],
+    "summary": "A popular way to meet the French. White sets up the King's Indian Attack and plays e5 to cramp Black's kingside.",
+    "ideas": [
+      "The e5-pawn gives White kingside space for an attack with h4, Nf1 and Bf4.",
+      "Black's counterplay is on the queenside with ...b5–b4 and ...a5."
+    ]
+  },
+  {
+    "id": "bird",
+    "name": "Bird's Opening",
+    "family": "Bird's Opening",
+    "eco": "A02",
+    "moves": "f4 {Controls e5, like a Dutch Defence with colours reversed.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "d5 Nf3 Nf6 e3 g6 b3 Bg7 Bb2 O-O Be2 c5 O-O Nc6", "weight": 2 },
+      { "moves": "d5 Nf3 g6 g3 Bg7 Bg2 Nf6 O-O O-O d3 c5", "weight": 1 }
+    ],
+    "summary": "Bird's Opening is a reversed Dutch. White controls e5 and often aims for a kingside attack.",
+    "ideas": [
+      "White's typical set-ups: b3 and Bb2 aiming at e5, or a Leningrad-style g3 and Bg2.",
+      "Black can strike at once with From's Gambit (1...e5).",
+      "Watch for ...Qh4+ ideas against White's weakened kingside."
+    ]
+  },
+  {
+    "id": "froms-gambit",
+    "side": "b",
+    "name": "From's Gambit",
+    "family": "Bird's Opening",
+    "eco": "A02",
+    "gambit": true,
+    "moves": "f4 e5 {Offers a pawn to exploit White's weakened kingside.} fxe5 d6 exd6 Bxd6 {Black has rapid development and threats like ...Qh4+.} Nf3",
+    "popularity": 2,
+    "lines": [
+      { "moves": "g5 {The Lasker Variation: kicks the f3-knight.} g3 g4 Nh4 Ne7 d4 Ng6 Nxg6 hxg6 Qd3", "weight": 2 }
+    ],
+    "summary": "From's Gambit is Black's sharpest answer to Bird's Opening. Black gives a pawn to aim everything at White's weakened kingside.",
+    "ideas": [
+      "Black's pieces target g3 and h2: ...Bd6, ...Nf6–g4, ...Qh4+.",
+      "White must defend precisely with d4, g3 and sometimes Qd3.",
+      "Known traps punish careless defence."
+    ]
+  },
+  {
+    "id": "larsen",
+    "name": "Nimzo-Larsen Attack",
+    "family": "Nimzo-Larsen Attack",
+    "eco": "A01",
+    "moves": "b3 {Fianchettoes the queen's bishop to aim at e5 and the long diagonal.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "e5 Bb2 Nc6 e3 d5 Bb5 {Pins the knight that defends e5.} Bd6 f4 Qh4+ g3 Qe7 Nf3 f6", "weight": 2 },
+      { "moves": "e5 Bb2 Nc6 c4 Nf6 Nf3 e4 Nd4 Bc5 Nxc6 dxc6 e3 Bf5 Qc2 Qe7 Be2 O-O-O {The position from Larsen–Spassky, 1970. Black's pieces are ready to pounce on the kingside.}", "weight": 1 },
+      { "moves": "d5 Bb2 Nf6 e3 Bf5 Nf3 e6 c4 Nbd7 Be2 h6 O-O", "weight": 2 }
+    ],
+    "summary": "The Nimzo-Larsen Attack (1.b3) puts the bishop on b2 at once. It is flexible and can lead to reversed Sicilian, Queen's Indian or Bird-like positions.",
+    "ideas": [
+      "The b2-bishop pressures e5 and the long diagonal.",
+      "White often plays e3, Bb5 or c4 depending on Black's set-up.",
+      "Black's natural reply is to occupy the centre with ...e5 or ...d5."
+    ]
+  }
+]

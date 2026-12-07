@@ -1,0 +1,340 @@
+[
+  {
+    "id": "queens-gambit",
+    "name": "Queen's Gambit",
+    "family": "Queen's Gambit",
+    "eco": "D06",
+    "gambit": true,
+    "moves": "d4 d5 c4 {Offers the c-pawn to deflect Black's d5-pawn from the centre. It is not a true gambit: Black cannot safely keep the pawn.}",
+    "popularity": 10,
+    "summary": "The Queen's Gambit is the classical way to play 1.d4. White attacks d5 from the side; Black can accept, decline with ...e6, or support d5 with ...c6 (the Slav).",
+    "ideas": [
+      "White wants to remove Black's d5-pawn and dominate the centre with e4.",
+      "Declining with ...e6 is solid but blocks the c8-bishop; ...c6 keeps it free.",
+      "Accepting gives up the centre temporarily in exchange for free development."
+    ]
+  },
+  {
+    "id": "qga",
+    "name": "Queen's Gambit Accepted",
+    "family": "Queen's Gambit",
+    "eco": "D20",
+    "moves": "d4 d5 c4 dxc4 {Takes the pawn, planning to give it back for free development.}",
+    "popularity": 5,
+    "lines": [
+      { "moves": "Nf3 Nf6 e3 e6 Bxc4 {White regains the pawn.} c5 {Black strikes at d4 to free the position.} O-O a6 a4 {Stops ...b5.} Nc6 Qe2 cxd4 Rd1 Be7 exd4 O-O Nc3 Nd5", "weight": 3 },
+      { "moves": "e4 {The most ambitious reply: take the full centre.} e5 {Strikes back at once.} Nf3 exd4 Bxc4 Nc6 O-O Be6 Bxe6 fxe6 Qb3 Qd7 Qxb7 Rb8 Qa6 Nf6", "weight": 2 }
+    ],
+    "summary": "In the QGA Black gives up the centre for a moment to develop freely and strike back with ...c5 or ...e5. It often leads to isolated-queen's-pawn positions.",
+    "ideas": [
+      "Black should not try to keep the c4-pawn; ...b5 usually backfires.",
+      "White gets an active game and often an isolated d-pawn with attacking chances.",
+      "Black's main breaks are ...c5 and ...e5."
+    ]
+  },
+  {
+    "id": "qgd",
+    "name": "Queen's Gambit Declined",
+    "family": "Queen's Gambit",
+    "eco": "D30",
+    "gambit": false,
+    "moves": "d4 d5 c4 e6 {Supports d5 solidly, at the cost of blocking the c8-bishop.} Nc3 Nf6",
+    "popularity": 8,
+    "lines": [
+      { "moves": "Nf3 Be7 Bf4 {A modern system: the bishop is active on f4.} O-O e3 c5 dxc5 Bxc5 Qc2 Nc6 a3 Qa5 Rd1", "weight": 2 }
+    ],
+    "summary": "The QGD is one of the most solid defences in chess. Black keeps a strong point on d5, develops calmly and aims to free the position with ...c5 or ...e5.",
+    "ideas": [
+      "Black's main problem is the light-squared bishop on c8; freeing it is a key theme.",
+      "White often uses the minority attack (b4–b5) in Carlsbad structures.",
+      "Black frees the position with ...c5, ...e5 or ...dxc4 at the right moment."
+    ]
+  },
+  {
+    "id": "qgd-orthodox",
+    "name": "Orthodox Defence",
+    "family": "Queen's Gambit",
+    "eco": "D63",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 {Pins the knight, increasing pressure on d5.} Be7 e3 O-O Nf3 Nbd7 {The classical set-up.}",
+    "popularity": 4,
+    "lines": [
+      "Rc1 {Prepares to win a tempo in the 'fight for a tempo' with Bd3.} c6 Bd3 dxc4 Bxc4 Nd5 {Capablanca's freeing manoeuvre: trade pieces.} Bxe7 Qxe7 O-O Nxc3 Rxc3 e5"
+    ],
+    "summary": "The Orthodox is the old main line of the QGD. Black plays ...Nbd7 and ...c6 and frees the game with Capablanca's ...dxc4, ...Nd5 and ...e5.",
+    "ideas": [
+      "Black relieves the cramp by trading pieces with ...Nd5.",
+      "The ...e5 break frees the c8-bishop.",
+      "White hopes Black stays cramped and plays for central pressure."
+    ]
+  },
+  {
+    "id": "qgd-tartakower",
+    "name": "Tartakower Defence",
+    "family": "Queen's Gambit",
+    "eco": "D58",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 {Asks the bishop.} Bh4 b6 {The Tartakower: the c8-bishop goes to b7.}",
+    "popularity": 4,
+    "lines": [
+      "cxd5 Nxd5 Bxe7 Qxe7 Nxd5 exd5 Rc1 Be6 {The bishop defends the c-pawn's advance.} Qa4 c5 Qa3 Rc8 Bb5"
+    ],
+    "summary": "The Tartakower solves the problem bishop by fianchettoing it with ...b6 and ...Bb7. It is a top-level favourite, played in many world championship matches.",
+    "ideas": [
+      "Black often ends up with 'hanging pawns' on c5 and d5 after ...c5.",
+      "White pressures the hanging pawns with rooks on the c- and d-files.",
+      "The bishop on b7 or e6 is much better than in the Orthodox."
+    ]
+  },
+  {
+    "id": "qgd-lasker",
+    "name": "Lasker Defence",
+    "family": "Queen's Gambit",
+    "eco": "D56",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 Ne4 {Forces trades to ease Black's position.}",
+    "popularity": 2,
+    "lines": [
+      "Bxe7 Qxe7 cxd5 Nxc3 bxc3 exd5 Qb3 Rd8 c4 dxc4 Bxc4 Nc6"
+    ],
+    "summary": "The Lasker Defence relieves pressure through exchanges. Black trades two pairs of minor pieces and reaches a solid, if slightly passive, position.",
+    "ideas": [
+      "Every trade brings Black closer to equality.",
+      "White gets a central pawn mass and pressure on the b-file.",
+      "Black should aim for ...c5 or ...e5 to free the game."
+    ]
+  },
+  {
+    "id": "qgd-exchange",
+    "side": "w",
+    "name": "Exchange Variation",
+    "family": "Queen's Gambit",
+    "eco": "D35",
+    "moves": "d4 d5 c4 e6 Nc3 Nf6 cxd5 {Creates the Carlsbad structure.} exd5 Bg5 c6",
+    "popularity": 4,
+    "lines": [
+      "e3 Be7 Bd3 Nbd7 Qc2 O-O Nge2 {Prepares f3 and e4, a plan made famous by Botvinnik.} Re8 O-O Nf8 f3"
+    ],
+    "summary": "The Exchange QGD fixes the structure early. White chooses between the minority attack (b4–b5) and the central plan with f3 and e4.",
+    "ideas": [
+      "The minority attack: White's b-pawn advances to create a weakness on c6.",
+      "Black often plays for a kingside attack with ...Ne4, ...Nf8–g6 and ...f5.",
+      "Botvinnik's plan with Nge2, f3 and e4 seizes the centre."
+    ]
+  },
+  {
+    "id": "qgd-tarrasch",
+    "name": "Tarrasch Defence",
+    "family": "Queen's Gambit",
+    "eco": "D32",
+    "moves": "d4 d5 c4 e6 Nc3 c5 {Strikes back at once, accepting an isolated d-pawn for free piece play.}",
+    "popularity": 2,
+    "lines": [
+      "cxd5 exd5 Nf3 Nc6 g3 {The fianchetto puts pressure on d5.} Nf6 Bg2 Be7 O-O O-O Bg5 cxd4 Nxd4 h6 Be3 Re8"
+    ],
+    "summary": "In the Tarrasch Black deliberately accepts an isolated d-pawn in exchange for active pieces and open lines.",
+    "ideas": [
+      "Black uses the d5-pawn for central control and plays for activity.",
+      "White blockades the pawn, trades pieces, and attacks it with the g2-bishop.",
+      "Endgames usually favour White; middlegames give Black chances."
+    ]
+  },
+  {
+    "id": "slav",
+    "name": "Slav Defence",
+    "family": "Slav Defence",
+    "eco": "D10",
+    "gambit": false,
+    "moves": "d4 d5 c4 c6 {Supports d5 with the c-pawn, keeping the c8-bishop free.}",
+    "popularity": 7,
+    "lines": [
+      { "moves": "Nf3 Nf6 Nc3 dxc4 {Takes the pawn now that a4 will be needed to regain it.} a4 {Stops ...b5.} Bf5 e3 e6 Bxc4 Bb4 O-O O-O Qe2 Nbd7 e4 Bg6 Bd3 Bh5 e5 Nd5", "weight": 3 },
+      { "moves": "Nf3 Nf6 Nc3 dxc4 a4 Bf5 Ne5 {The Dutch Variation: White recaptures on c4 with the knight.} Nbd7 Nxc4 Qc7 g3 e5 dxe5 Nxe5 Bf4 Nfd7 Bg2", "weight": 1 },
+      { "moves": "Nf3 Nf6 Nc3 a6 {The Chebanenko: prepares ...b5 or ...Bg4.} e3 b5 b3 Bg4 Be2 e6", "weight": 1 },
+      { "moves": "cxd5 {The Exchange Slav: symmetrical and solid.} cxd5 Nc3 Nf6 Bf4 Nc6 e3 Bf5 Nf3 e6 Qb3 Bb4", "weight": 1 }
+    ],
+    "summary": "The Slav supports d5 with the c-pawn, so the c8-bishop can develop to f5 or g4 before ...e6. It is solid and very popular at all levels.",
+    "ideas": [
+      "Black often takes on c4 and then develops the bishop to f5.",
+      "White plays a4 to stop ...b5, then regains the c4-pawn.",
+      "The Exchange Slav is symmetrical; small advantages decide."
+    ]
+  },
+  {
+    "id": "semi-slav",
+    "name": "Semi-Slav Defence",
+    "family": "Slav Defence",
+    "eco": "D43",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 {Combines ...c6 and ...e6, threatening to take on c4 and hold the pawn with ...b5.}",
+    "popularity": 6,
+    "summary": "The Semi-Slav is a rich and sharp defence. Black supports d5 twice and threatens ...dxc4 with ...b5, leading to some of the most theoretical lines in chess.",
+    "ideas": [
+      "After 5.e3 Black plays the Meran with ...Nbd7, ...dxc4 and ...b5.",
+      "After 5.Bg5 Black chooses between the wild Botvinnik (...dxc4) and the solid Moscow (...h6).",
+      "Black's light-squared bishop often goes to b7 after ...b5."
+    ]
+  },
+  {
+    "id": "meran",
+    "side": "b",
+    "name": "Meran Variation",
+    "family": "Slav Defence",
+    "eco": "D47",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 e3 Nbd7 Bd3 dxc4 Bxc4 b5 {Gains queenside space with tempo on the bishop.} Bd3",
+    "popularity": 4,
+    "lines": [
+      "Bb7 O-O a6 e4 c5 {Black hits back in the centre.} d5 Qc7 dxe6 fxe6 Bc2 c4",
+      "a6 e4 c5 e5 cxd4 Nxb5 Nxe5 Nxe5 axb5"
+    ],
+    "summary": "The Meran is the classical main line of the Semi-Slav. Black expands on the queenside with ...b5, ...a6 and ...c5 while White pushes e4–e5 in the centre.",
+    "ideas": [
+      "Black's ...c5 break is the key freeing move.",
+      "White's e4 and e5 push aims at Black's kingside.",
+      "Tactics on the long a8–h1 diagonal are common."
+    ]
+  },
+  {
+    "id": "botvinnik",
+    "name": "Botvinnik Variation",
+    "family": "Slav Defence",
+    "eco": "D44",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 Bg5 dxc4 {Grabs the pawn and holds it with ...b5.} e4 b5 e5 h6 Bh4 g5 {Black counterattacks the pinning bishop.} Nxg5 {A piece sacrifice: White regains it at once.} hxg5 Bxg5 Nbd7",
+    "popularity": 2,
+    "lines": [
+      "exf6 Bb7 g3 c5 d5 Qb6 Bg2 O-O-O O-O b4"
+    ],
+    "summary": "The Botvinnik is one of the sharpest lines in all of opening theory. Material balance swings wildly and both kings are in danger.",
+    "ideas": [
+      "Black castles queenside and uses the long diagonal and the central pawn mass.",
+      "White's f6-pawn is a thorn in Black's kingside.",
+      "Pure memorisation and calculation: one wrong move loses."
+    ]
+  },
+  {
+    "id": "moscow",
+    "name": "Moscow Variation",
+    "family": "Slav Defence",
+    "eco": "D43",
+    "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 Bg5 h6 {Asks the bishop to decide.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Bxf6 Qxf6 e3 Nd7 Bd3 dxc4 Bxc4 g6 O-O Bg7", "weight": 2 },
+      { "moves": "Bh4 {The Anti-Moscow Gambit.} dxc4 e4 g5 Bg3 b5 Be2 Bb7 O-O Nbd7", "weight": 1 }
+    ],
+    "summary": "The Moscow Variation gives Black the bishop pair in exchange for a little space after 6.Bxf6. The Anti-Moscow Gambit (6.Bh4) is a sharp alternative.",
+    "ideas": [
+      "Black's bishops and solid structure compensate for White's central control.",
+      "In the Anti-Moscow Gambit White gives the c-pawn for attacking chances.",
+      "...dxc4 and ...e5 or ...c5 are Black's freeing ideas."
+    ]
+  },
+  {
+    "id": "catalan",
+    "name": "Catalan Opening",
+    "family": "Catalan Opening",
+    "eco": "E01",
+    "moves": "d4 Nf6 c4 e6 g3 {The bishop on g2 will pressure d5 and the long diagonal.} d5 Bg2",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Be7 Nf3 O-O O-O dxc4 {The Open Catalan: Black grabs the pawn.} Qc2 a6 a4 Bd7 Qxc4 Bc6 Bf4 a5 Nc3 Na6", "weight": 2 },
+      { "moves": "Be7 Nf3 O-O O-O Nbd7 {The Closed Catalan: Black keeps d5.} Qc2 c6 Nbd2 b6 e4 Bb7 b3 Rc8", "weight": 2 },
+      { "moves": "dxc4 Nf3 c5 O-O Nc6 Qa4 cxd4 Nxd4 Qxd4 Bxc6+ Bd7 Rd1 Qxd1+ Qxd1 Bxc6", "weight": 1 }
+    ],
+    "summary": "The Catalan combines the Queen's Gambit with a kingside fianchetto. White's g2-bishop puts lasting pressure on the queenside, and White often happily sacrifices the c4-pawn.",
+    "ideas": [
+      "White's main asset is the long-diagonal pressure from g2.",
+      "In the Open Catalan Black takes on c4 and tries to hold it or return it favourably.",
+      "In the Closed Catalan Black keeps d5 and fights with ...c6, ...b6 and ...Bb7."
+    ]
+  },
+  {
+    "id": "albin",
+    "name": "Albin Countergambit",
+    "family": "Albin Countergambit",
+    "eco": "D08",
+    "gambit": true,
+    "moves": "d4 d5 c4 e5 {Counter-gambits a central pawn.} dxe5 d4 {The d4-pawn becomes a wedge in White's camp.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "Nf3 Nc6 g3 Be6 Nbd2 Qd7 Bg2 O-O-O O-O Bh3", "weight": 3 },
+      { "moves": "e3 {A natural-looking mistake.} Bb4+ Bd2 dxe3 Bxb4 exf2+ Ke2 fxg1=N+ {The Lasker Trap: an underpromotion to a knight with check wins material.}", "weight": 1 }
+    ],
+    "summary": "The Albin Countergambit gives up a pawn for a cramping wedge on d4 and attacking chances, often with opposite-side castling.",
+    "ideas": [
+      "Black castles queenside and attacks with ...Bh3, ...h5 and ...Nge7–g6.",
+      "White should return the pawn at the right moment and finish development.",
+      "Beware the Lasker Trap after 4.e3?."
+    ]
+  },
+  {
+    "id": "london",
+    "name": "London System",
+    "family": "London System",
+    "eco": "D02",
+    "moves": "d4 d5 Bf4 {Develops the bishop before e3 locks it in.}",
+    "popularity": 6,
+    "lines": [
+      { "moves": "Nf6 e3 c5 c3 Nc6 Nd2 e6 Ngf3 Bd6 Bg3 O-O Bd3", "weight": 3 },
+      { "moves": "c5 e3 Nc6 Nf3 Nf6 Nbd2 Bf5 c3 e6", "weight": 1 }
+    ],
+    "summary": "The London System is a reliable set-up: d4, Bf4, e3, Nf3, c3, Nbd2 and Bd3. White plays the same moves against almost anything.",
+    "ideas": [
+      "White builds a pyramid (c3, d4, e3) and aims for a kingside attack with Ne5, Qf3 or h4.",
+      "Black's best plans involve ...c5 and ...Qb6 to hit b2, or ...Bd6 to trade the f4-bishop.",
+      "Low theory, high understanding: learn the plans."
+    ]
+  },
+  {
+    "id": "london-nf6",
+    "name": "London System vs. ...Nf6",
+    "family": "London System",
+    "eco": "A46",
+    "moves": "d4 Nf6 Nf3 {Keeps options open before Bf4.}",
+    "popularity": 4,
+    "lines": [
+      { "moves": "g6 Bf4 {The London against the King's Indian set-up.} Bg7 e3 O-O Be2 d6 h3", "weight": 2 },
+      { "moves": "e6 Bf4 c5 e3 Nc6 Nbd2 d5 c3 Bd6 Bg3 O-O Bd3", "weight": 2 }
+    ],
+    "summary": "The London is often reached via 1.d4 Nf6 2.Nf3. White's system stays the same whether Black plays ...g6, ...e6 or ...d5.",
+    "ideas": [
+      "White keeps the bishop on f4 (or g3 after ...Bd6) and builds the pyramid.",
+      "Against ...g6 set-ups, White often plays h3 and Be2 for a solid position."
+    ]
+  },
+  {
+    "id": "trompowsky",
+    "name": "Trompowsky Attack",
+    "family": "Trompowsky Attack",
+    "eco": "A45",
+    "moves": "d4 Nf6 Bg5 {Threatens to double Black's pawns with Bxf6.}",
+    "popularity": 3,
+    "lines": [
+      { "moves": "Ne4 {Attacks the bishop and avoids doubled pawns.} Bf4 c5 f3 Qa5+ c3 Nf6 Nd2 cxd4 Nb3 Qb6 Qxd4 Nc6 Qxb6 axb6", "weight": 2 },
+      { "moves": "e6 e4 h6 Bxf6 Qxf6 Nc3 d6 Qd2 g5", "weight": 2 },
+      { "moves": "d5 Bxf6 exf6 e3 Bd6 c4 dxc4 Bxc4 O-O Nc3", "weight": 1 }
+    ],
+    "summary": "The Trompowsky is an aggressive sideline that avoids the main Indian theory. White plays an early Bg5 and is often happy to give up the bishop for the knight.",
+    "ideas": [
+      "Bxf6 gives Black the bishop pair but damages the pawn structure.",
+      "After ...Ne4, White chases the knight with f3 or h4.",
+      "Black's most active plans involve ...c5 and ...Qb6 against b2."
+    ]
+  },
+  {
+    "id": "blackmar-diemer",
+    "name": "Blackmar-Diemer Gambit",
+    "family": "Blackmar-Diemer Gambit",
+    "eco": "D00",
+    "gambit": true,
+    "moves": "d4 d5 e4 {Offers the e-pawn.} dxe4 Nc3 Nf6 f3 {Offers the f-pawn too, opening the f-file.}",
+    "popularity": 2,
+    "lines": [
+      { "moves": "exf3 Nxf3 Bg4 {The Teichmann Defence: pin and trade the f3-knight.} h3 Bxf3 Qxf3 c6 Be3 e6 Bd3 Nbd7 O-O", "weight": 2 },
+      { "moves": "exf3 Nxf3 e6 {The Euwe Defence: solid and simple.} Bg5 Be7 Bd3 Nc6 O-O", "weight": 1 },
+      { "moves": "exf3 Nxf3 g6 {The Bogoljubov Defence: fianchetto.} Bc4 Bg7 O-O O-O Qe1", "weight": 1 }
+    ],
+    "summary": "The Blackmar-Diemer is a club favourite. White gives a pawn for an open f-file, rapid development and a kingside attack.",
+    "ideas": [
+      "White attacks with Bd3, O-O, Qe1–h4 and rooks on the f-file.",
+      "Black should develop calmly and return material if needed.",
+      "If Black consolidates, the extra pawn gives a good endgame."
+    ]
+  }
+]
