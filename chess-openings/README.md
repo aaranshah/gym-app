@@ -63,7 +63,7 @@ Openings live in `src/data/openings/*.json` and are merged into a single move tr
 
 - Moves are SAN. Move numbers (`1.`, `5...`) are optional, and `{...}` after a move is its explanation.
 - To add an opening, add an object to one of the JSON files (or add a new file and list it in `src/data/index.ts`), then run `npm run validate`. Every move is replayed with chess.js. Illegal moves, non-canonical SAN (`Ngf3` where `Nf3` is unambiguous), duplicate ids, two names for one position and missing descriptions all fail the build.
-- `npx tsx scripts/engine-check.ts [depth] [cp]` has Stockfish evaluate every book move and lists the ones that lose more than `cp` centipawns. Gambits and traps appear on purpose; anything else deserves a second look. At depth 14 with a 110 cp threshold, all 3,138 moves pass apart from known gambits and traps such as the Lasker Trap in the Albin.
+- `npx tsx scripts/engine-check.ts [depth] [cp]` has Stockfish evaluate every book move and lists the ones that lose more than `cp` centipawns. Gambits and traps appear on purpose; anything else deserves a second look. At depth 20 with a 50 cp threshold (flagged moves re-checked at depth 24), the only non-gambit moves more than half a pawn off the engine's choice are a few established main lines it ranks slightly lower (10.b3 in the Closed Catalan, 8...h5 in the Keres Attack, 9.e4 in the Ilyin-Zhenevsky Dutch) and the deliberate mistake 5...Nxd5 that the Fried Liver punishes.
 
 ## Code map
 

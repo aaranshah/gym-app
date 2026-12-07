@@ -100,7 +100,7 @@
     "lines": [
       { "moves": "Qb6 {Piles up on d4 and eyes b2.} a3 {Prepares b4 to gain queenside space.} c4 Nbd2 Na5 Rb1 Bd7 h4", "weight": 2 },
       { "moves": "Bd7 Be2 Nge7 Na3 cxd4 cxd4 Nf5 Nc2 Qb6 O-O", "weight": 2 },
-      { "moves": "Qb6 Be2 cxd4 cxd4 Nh6 {The knight heads to f5 to hit d4.} b3 Nf5 Bb2 Bb4+ Kf1", "weight": 1 }
+      { "moves": "Qb6 Be2 cxd4 cxd4 Nh6 {The knight heads to f5 to hit d4.} Nc3 Nf5 Na4 {Chases the queen off the b6-d4 diagonal.} Qa5+ Bd2 Bb4 Bc3 b5 a3 Bxc3+ Nxc3 b4", "weight": 1 }
     ],
     "summary": "In the Advance Variation White pushes e5 to gain space at once. The fight revolves around the d4-pawn, the base of White's chain.",
     "ideas": [

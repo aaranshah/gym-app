@@ -331,8 +331,7 @@
     "popularity": 3,
     "side": "w",
     "lines": [
-      { "moves": "Nb4 {Defends d5 and eyes c2.} a3 Nxc2+ Kd1 Nxa1 Nxd5 {Regains material while keeping a vicious attack on Black's king.} Qh4", "weight": 1 },
-      { "moves": "Nb4 O-O {The most testing: White castles first and brings the rook into the attack.} c6 d4 {Opens the centre to get at Black's king.}", "weight": 2 }
+      { "moves": "Nb4 {Defends d5 and eyes c2.} O-O {The most testing: White castles first and brings the rook into the attack.} c6 d4 {Opens the centre to get at Black's king.}", "weight": 2 }
     ],
     "summary": "The Fried Liver is a knight sacrifice on f7 that pulls Black's king to e6. It is a classic attacking pattern every club player should know, and the reason Black prefers 5...Na5.",
     "ideas": [
