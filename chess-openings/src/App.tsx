@@ -145,6 +145,8 @@ export function App() {
             onStart={(o, c, m) => start(o, c, m)}
             onRandom={startRandom}
             onReview={() => startReview()}
+            sort={settings.librarySort}
+            onSort={(librarySort) => updateSettings({ librarySort })}
           />
         )}
         {view === 'train' &&

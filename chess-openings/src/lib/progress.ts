@@ -36,6 +36,7 @@ export interface Settings {
   weighted: boolean;
   showDests: boolean;
   engineLevel: number;
+  librarySort: 'family' | 'popular';
 }
 
 export interface Progress {
@@ -57,6 +58,7 @@ export const DEFAULT_SETTINGS: Settings = {
   weighted: true,
   showDests: true,
   engineLevel: 4,
+  librarySort: 'family',
 };
 
 export function emptyProgress(): Progress {

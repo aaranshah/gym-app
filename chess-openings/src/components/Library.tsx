@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { LIBRARY } from '../lib/library';
 import { formatMoves, type Color, type Opening } from '../lib/tree';
 import type { Mode } from '../lib/trainer';
-import { accuracy, type Progress } from '../lib/progress';
+import { accuracy, type Progress, type Settings } from '../lib/progress';
 
 type ColourFilter = 'all' | 'w' | 'b';
 type GambitFilter = 'all' | 'gambit' | 'solid';
@@ -15,6 +15,8 @@ interface Props {
   onStart: (opening: Opening, color: Color | 'random', mode: Mode) => void;
   onRandom: () => void;
   onReview: () => void;
+  sort: Settings['librarySort'];
+  onSort: (sort: Settings['librarySort']) => void;
 }
 
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -43,7 +45,7 @@ const SECTION_NOTES: Record<string, string> = {
   'Flank openings': 'White fights for the centre from the wings: c4, Nf3, f4 and b3.',
 };
 
-export function Library({ progress, dueCount, selectedId, onSelect, onStart, onRandom, onReview }: Props) {
+export function Library({ progress, dueCount, selectedId, onSelect, onStart, onRandom, onReview, sort, onSort }: Props) {
   const [query, setQuery] = useState('');
   const [colour, setColour] = useState<ColourFilter>('all');
   const [gambit, setGambit] = useState<GambitFilter>('all');
@@ -72,6 +74,34 @@ export function Library({ progress, dueCount, selectedId, onSelect, onStart, onR
     for (const fams of out.values()) for (const list of fams.values()) list.sort((a, b) => a.node.ply - b.node.ply || b.popularity - a.popularity);
     return out;
   }, [filtered]);
+
+  // Most played first; among equals, the earlier (broader) position first.
+  const ranked = useMemo(
+    () => [...filtered].sort((a, b) => b.popularity - a.popularity || a.node.ply - b.node.ply || a.fullName.localeCompare(b.fullName)),
+    [filtered],
+  );
+
+  const row = (o: Opening, rank?: number) => {
+    const acc = accuracy(progress.openings[o.id]);
+    return (
+      <li key={o.id}>
+        <button className={`op-row${selectedId === o.id ? ' sel' : ''}${rank ? ' ranked' : ''}`} onClick={() => onSelect(selectedId === o.id ? null : o.id)} aria-expanded={selectedId === o.id}>
+          {rank && <span className="op-rank" aria-label={`Rank ${rank}`}>{rank}</span>}
+          <span className="op-name">
+            {rank && o.name !== o.family ? <><span className="op-family">{o.family}:</span> {o.name}</> : o.name}
+            {o.gambit && <span className="tag gambit">Gambit</span>}
+          </span>
+          <span className="op-moves">{formatMoves(o.path)}</span>
+          <span className="op-meta">
+            {rank && <span className="pop" title="How often it is played, out of 10">{'●'.repeat(Math.ceil(o.popularity / 2))}<span className="pop-off">{'●'.repeat(5 - Math.ceil(o.popularity / 2))}</span></span>}
+            {o.eco && <span>{o.eco}</span>}
+            <span>{o.lineCount} {o.lineCount === 1 ? 'line' : 'lines'}</span>
+            {acc !== null && <span className="acc" title="Your accuracy">{Math.round(acc * 100)}%</span>}
+          </span>
+        </button>
+      </li>
+    );
+  };
 
   const selected = selectedId ? LIBRARY.byId.get(selectedId) ?? null : null;
 
@@ -117,8 +147,19 @@ export function Library({ progress, dueCount, selectedId, onSelect, onStart, onR
                 <button key={v} role="radio" aria-checked={gambit === v} className={gambit === v ? 'on' : ''} onClick={() => setGambit(v)}>{l}</button>
               ))}
             </div>
+            <div className="segmented" role="radiogroup" aria-label="Sort">
+              {([
+                ['family', 'By family'],
+                ['popular', 'Most played'],
+              ] as [Settings['librarySort'], string][]).map(([v, l]) => (
+                <button key={v} role="radio" aria-checked={sort === v} className={sort === v ? 'on' : ''} onClick={() => onSort(v)}>{l}</button>
+              ))}
+            </div>
           </div>
-          <p className="muted small">{filtered.length} of {LIBRARY.openings.length} openings</p>
+          <p className="muted small">
+            {filtered.length} of {LIBRARY.openings.length} openings
+            {sort === 'popular' && ', most played first (an approximate rating of how often each is seen in club and master games)'}
+          </p>
         </div>
 
         {filtered.length === 0 && (
@@ -128,42 +169,29 @@ export function Library({ progress, dueCount, selectedId, onSelect, onStart, onR
           </div>
         )}
 
-        {[...sections.entries()].map(([section, fams]) =>
-          fams.size === 0 ? null : (
-            <section key={section} className="lib-section">
-              <header className="lib-section-head">
-                <h2>{section}</h2>
-                <p>{SECTION_NOTES[section]}</p>
-              </header>
-              {[...fams.entries()].map(([family, list]) => (
-                <div key={family} className="family">
-                  <h3>{family}</h3>
-                  <ul>
-                    {list.map((o) => {
-                      const acc = accuracy(progress.openings[o.id]);
-                      return (
-                        <li key={o.id}>
-                          <button className={`op-row${selectedId === o.id ? ' sel' : ''}`} onClick={() => onSelect(selectedId === o.id ? null : o.id)} aria-expanded={selectedId === o.id}>
-                            <span className="op-name">
-                              {o.name === o.family ? o.name : o.name}
-                              {o.gambit && <span className="tag gambit">Gambit</span>}
-                            </span>
-                            <span className="op-moves">{formatMoves(o.path)}</span>
-                            <span className="op-meta">
-                              {o.eco && <span>{o.eco}</span>}
-                              <span>{o.lineCount} {o.lineCount === 1 ? 'line' : 'lines'}</span>
-                              {acc !== null && <span className="acc" title="Your accuracy">{Math.round(acc * 100)}%</span>}
-                            </span>
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </div>
-              ))}
-            </section>
-          ),
+        {sort === 'popular' && ranked.length > 0 && (
+          <section className="lib-section">
+            <ol className="ranked-list">{ranked.map((o, i) => row(o, i + 1))}</ol>
+          </section>
         )}
+
+        {sort === 'family' &&
+          [...sections.entries()].map(([section, fams]) =>
+            fams.size === 0 ? null : (
+              <section key={section} className="lib-section">
+                <header className="lib-section-head">
+                  <h2>{section}</h2>
+                  <p>{SECTION_NOTES[section]}</p>
+                </header>
+                {[...fams.entries()].map(([family, list]) => (
+                  <div key={family} className="family">
+                    <h3>{family}</h3>
+                    <ul>{list.map((o) => row(o))}</ul>
+                  </div>
+                ))}
+              </section>
+            ),
+          )}
       </div>
       {selected && <Detail key={selected.id} opening={selected} progress={progress} onClose={() => onSelect(null)} onStart={onStart} />}
     </div>

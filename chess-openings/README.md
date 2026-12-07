@@ -25,7 +25,7 @@ npm run build:pages   # validates, then builds into ../chess
 
 ## What it does
 
-- **Library**: 134 named openings and variations in 41 families (1.e4, 1.d4 and flank openings), with 252 distinct lines. You can search by name, ECO code or first moves (`1.e4 c5 2.c3`), filter by side, and show or hide gambits. Each opening has a summary and its key ideas.
+- **Library**: 134 named openings and variations in 41 families (1.e4, 1.d4 and flank openings), with 252 distinct lines. You can search by name, ECO code or first moves (`1.e4 c5 2.c3`), filter by side, show or hide gambits, and sort by family or by how often each opening is played. Each opening has a summary and its key ideas.
 - **Play against the book**: choose White, Black or Random. If you play Black, the bot moves first. Where theory branches, the bot picks a branch at random. By default it favours popular lines; you can turn that off in the footer.
 - **Mistakes**: a move outside the line shows "Not the book move" and the correct move or moves, with the reason. You can try again or have the book move played for you.
 - **Learn and Drill**: Learn mode shows each of your moves as an arrow before you play it. Drill mode makes you play from memory. **Surprise me** starts a drill on a random opening.

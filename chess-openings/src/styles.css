@@ -280,9 +280,21 @@ cg-board square.check { background: radial-gradient(ellipse at center, rgb(178 5
 .op-meta { display: flex; gap: 0.6rem; color: var(--muted); font-size: 0.75rem; justify-content: flex-end; white-space: nowrap; }
 .op-meta .acc { color: var(--teal); font-weight: 700; }
 .op-meta .due { color: var(--brass-ink); font-weight: 700; }
+.ranked-list { list-style: none; padding: 0; margin-top: -1.25rem; }
+.ranked-list li:first-child .op-row { border-top: 0; }
+.op-row.ranked { grid-template-columns: 2.25rem minmax(10rem, 1.1fr) minmax(0, 1.6fr) auto; }
+.op-rank { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.ranked-list li:nth-child(-n + 10) .op-rank { color: var(--brass-ink); }
+.op-family { font-weight: 400; color: var(--muted); }
+.op-meta .pop { color: var(--brass); letter-spacing: 1px; font-size: 0.6rem; }
+.op-meta .pop-off { color: var(--line); }
 @media (max-width: 640px) {
   .op-row, .review-row { grid-template-columns: 1fr auto; }
   .op-moves { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
+}
+@media (max-width: 640px) {
+  .op-row.ranked { grid-template-columns: 2rem 1fr auto; }
+  .op-row.ranked .op-moves { grid-column: 2 / -1; }
 }
 
 .detail {
