@@ -10,7 +10,8 @@
     "build": "npm run validate && npm run engine && tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate": "tsx scripts/validate.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build:pages": "npm run validate && npm run engine && tsc --noEmit && vite build --outDir ../chess --emptyOutDir"
   },
   "dependencies": {
     "@fontsource-variable/schibsted-grotesk": "^5.3.1",

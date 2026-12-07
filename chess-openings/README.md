@@ -13,7 +13,15 @@ npm test           # unit tests (tree, trainer, progress, data legality)
 npm run validate   # checks every opening line with chess.js
 ```
 
-`dist/` is a static site (relative paths), so it can be served from any folder or from GitHub Pages.
+`dist/` is a static site (relative paths), so it can be served from any folder.
+
+### GitHub Pages
+
+The built app is committed in `/chess` at the repository root, so GitHub Pages serves it at `https://<user>.github.io/<repo>/chess/` (the gym app stays at the root). After changing the app or its openings, rebuild that folder and commit it:
+
+```sh
+npm run build:pages   # validates, then builds into ../chess
+```
 
 ## What it does
 
