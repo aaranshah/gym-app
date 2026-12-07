@@ -337,3 +337,21 @@ h3 { font-size: 1.05rem; }
 .done-card h1 { margin: 0.2rem 0 0.5rem; }
 .kicker { color: var(--brass-ink); font-weight: 700; font-size: 0.875rem; }
 .actions .big { width: auto; flex: 1; }
+
+/* ---------- Review ---------- */
+.graded { display: flex; gap: 0.6rem; align-items: baseline; font-size: 0.875rem; padding: 0.4rem 0.7rem; border-radius: 8px; background: var(--surface-2); }
+.graded b { font-family: var(--display); }
+.graded.g1 b { color: var(--rose); }
+.graded.g2 b { color: var(--s1); }
+.graded.g3 b { color: var(--teal); }
+.graded.g4 b { color: var(--teal); }
+.grade-bars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; margin: 1rem 0; }
+.gb { border-radius: var(--r); padding: 0.7rem; background: var(--surface-2); text-align: center; }
+.gb b { display: block; font-family: var(--display); font-size: 1.8rem; line-height: 1.1; }
+.gb span { font-size: 0.8125rem; color: var(--muted); }
+.gb.g1 b { color: var(--rose); }
+.gb.g2 b { color: var(--s1); }
+.gb.g3 b, .gb.g4 b { color: var(--teal); }
+.why-check { border-left-color: var(--brass); }
+.why-check textarea { width: 100%; margin-top: 0.5rem; font: inherit; font-size: 16px; padding: 0.5rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); resize: vertical; }
+.your-answer { font-style: italic; }

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { LearnView } from './components/LearnView';
 import { LibraryPage } from './components/LibraryPage';
+import { ReviewView } from './components/ReviewView';
 import { TodayPage } from './components/TodayPage';
 import { RepertoirePage } from './components/RepertoirePage';
 import { boot, updateSettings } from './lib/actions';
@@ -132,6 +133,17 @@ export function App() {
                 <button onClick={exit}>Back to today</button>
               </>
             }
+          />
+        ) : session?.kind === 'review' ? (
+          <ReviewView
+            key={session.key}
+            onExit={exit}
+            doneActions={(dueNow) => (
+              <>
+                {dueNow > 0 && <button className="primary" onClick={startReview}>Review {dueNow} more</button>}
+                <button onClick={exit}>Back to today</button>
+              </>
+            )}
           />
         ) : tab === 'today' ? (
           <TodayPage onLearn={() => startLearn()} onReview={startReview} onRelearn={startRelearn} onLibrary={() => go('library')} />
